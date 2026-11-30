@@ -1,0 +1,114 @@
+{
+  "notes": [
+    {
+      "id": "note_1",
+      "title": "Garabatos en la Pared",
+      "author": "Prisionero Anónimo",
+      "location": "Bosque de los Primeros Ecos",
+      "content": "«Se escuchan pasos entre las ramas... no son animales. Llevan armaduras con el sello del Bucle. Me escondí bajo el puente, pero el frío me está matando. Si alguien lee esto, no confíen en las luces azules.»"
+    },
+    {
+      "id": "note_2",
+      "title": "Manifiesto de Inundación",
+      "author": "Capitán del Canal",
+      "location": "Ciudad de las Mareas",
+      "content": "«Abrieron las compuertas a propósito. Dijeron que era para purificar la ciudad, pero lo que querían era ahogar a los testigos. El agua sube un metro cada noche...»"
+    },
+    {
+      "id": "note_3",
+      "title": "Registro de Turno Minero",
+      "author": "Capataz Ruiz",
+      "location": "Minas del Silencio",
+      "content": "«Nivel -4. Encontramos una veta mineral que emite calor y pulsaciones, como si estuviera viva. El Minero Colosal ya no responde a los mandos manuales... parece obedecer a una señal remota de la Ciudadela.»"
+    },
+    {
+      "id": "note_4",
+      "title": "Informe Quirúrgico Incompleto",
+      "author": "Dr. San Vesper",
+      "location": "Hospital de San Vesper (Sala 7)",
+      "content": "«Sujeto #114. La extracción del recuerdo del ser querido provoca un shock inicial, pero incrementa la resistencia física en un 300%. Vane exige que todos los sujetos capturados sean sometidos al procedimiento antes del amanecer.»"
+    },
+    {
+      "id": "note_4b",
+      "title": "Llave del Sótano Clínico",
+      "author": "Enfermera Clara",
+      "location": "Hospital de San Vesper (Ala Sur)",
+      "content": "«Oculté el acceso al sanatorio subterráneo tras la morgue. Solo la vieja llave enmohecida de los mineros puede forzar ese cerrojo.»"
+    },
+    {
+      "id": "note_4c",
+      "title": "Código de la Terminal Oculta",
+      "author": "Sora (Anotación)",
+      "location": "La Morgue Inundada",
+      "content": "«Las cintas de audio del Archivo de las Voces están indexadas desde esta terminal hospitalaria. Activarla abrirá el pasaje al Archivo.»"
+    },
+    {
+      "id": "note_5",
+      "title": "Orden de Traslado: Elena",
+      "author": "Comandante Carmesí",
+      "location": "Distrito Carmesí",
+      "content": "«La prisionera identificada como Elena debe ser custodiada bajo celda reforzada de nivel 4. No permitir visitas. Su dolor emocional es la clave para desestabilizar al nuevo objetivo que se aproxima.»"
+    },
+    {
+      "id": "note_6",
+      "title": "Ficha de Reclusión: Doña Carmen",
+      "author": "Guardia de la Cripta",
+      "location": "El Bosque Sepultado",
+      "content": "«La madre del intruso ha sido trasladada al santuario interior. A pesar de las amenazas, no deja de orar por su hijo. Orden de no ejecutarla hasta que el intruso llegue a las puertas del trono.»"
+    },
+    {
+      "id": "note_7",
+      "title": "Testamento de un Hereje",
+      "author": "Inquisidor Arrepentido",
+      "location": "Catedral de los Juramentos",
+      "content": "«El Juramento no era para proteger el reino; era para sellar a las almas en una prisión temporal eterna. Vane no es un rey... es un carcelero cósmico que teme morir.»"
+    },
+    {
+      "id": "note_8",
+      "title": "Bitácora del Centinela Helado",
+      "author": "Vigía del Hielo",
+      "location": "Fortaleza Helada",
+      "content": "«La ventisca no cesa. Vemos siluetas en la niebla que se parecen a nosotros mismos... o a quienes fuimos en otra vida. Este frío congela hasta los pensamientos.»"
+    },
+    {
+      "id": "note_9",
+      "title": "Cartas de los Caídos",
+      "author": "Múltiples Soldados",
+      "location": "Reino de los Ausentes",
+      "content": "«Si regresas a casa, dile a mi familia que luché con honor. Nunca supimos cuántos equipos vinieron antes que nosotros, pero encontramos sus armas clavadas en la roca.»"
+    },
+    {
+      "id": "note_10",
+      "title": "Planos del Cronómetro del Bucle",
+      "author": "Vane, El Creador",
+      "location": "Ciudadela del Villano",
+      "content": "«Cuando la desesperación alcanza su punto cenital, la energía acumulada permite invertir el flujo temporal. La pesadilla es perfecta porque se alimenta de la esperanza que renace en cada ciclo.»"
+    }
+  ],
+  "secret_rooms": [
+    {
+      "id": "room_1",
+      "name": "La Morgue Inundada",
+      "map_id": "map_4",
+      "note_id": "note_4c",
+      "atmosphere": "Camillas volcadas, luces intermitentes y sangre estilizada",
+      "description": "Un quirófano clandestino donde los instrumentos yacen junto a expedientes quemados y una terminal oculta."
+    },
+    {
+      "id": "room_2",
+      "name": "El Mausoleo de los Recuerdos",
+      "map_id": "map_6",
+      "note_id": "note_6",
+      "atmosphere": "Niebla espesa, lápidas caídas y huellas frescas",
+      "description": "Recinto sepulcral oculto donde reposan pertenencias de familias arrancadas de sus hogares."
+    },
+    {
+      "id": "room_3",
+      "name": "La Cámara de la Revelación",
+      "map_id": "map_10",
+      "note_id": "note_10",
+      "atmosphere": "Mural inmenso con emblemas de docenas de protagonistas caídos",
+      "description": "La antesala personal de Vane donde colecciona recuerdos de cada expedición derrotada en los bucles previos."
+    }
+  ]
+}

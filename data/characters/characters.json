@@ -1,0 +1,123 @@
+{
+  "playable": [
+    {
+      "id": "duelist",
+      "display_name": "Duelista de Acero",
+      "title": "Precisión y Esgrima Letal",
+      "description": "Maestro de la esgrima ágil y el contraataque quirúrgico. Encadena combos veloces con alta tasa crítica.",
+      "select_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "preview_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "game_sprite": "res://assets/images/characters/protagonist/protagonist_idle_0.png",
+      "bonus_hp": 10,
+      "bonus_damage": 6,
+      "bonus_speed": 18
+    },
+    {
+      "id": "threshold_guardian",
+      "display_name": "Guardián del Umbral",
+      "title": "Bastión Inquebrantable",
+      "description": "Combatiente blindado de vanguardia que soporta asaltos devastadores dispuesto a rescatar a Elena y Doña Carmen.",
+      "select_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "preview_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "game_sprite": "res://assets/images/characters/protagonist/protagonist_idle_0.png",
+      "bonus_hp": 30,
+      "bonus_damage": 6,
+      "bonus_speed": -6
+    },
+    {
+      "id": "shadow_hunter",
+      "display_name": "Cazador de Sombras",
+      "title": "Tirador Táctico Letal",
+      "description": "Especialista en ataques a distancia y precisión crítica contra las fuerzas del Bucle.",
+      "select_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "preview_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "game_sprite": "res://assets/images/characters/protagonist/protagonist_idle_0.png",
+      "bonus_hp": 0,
+      "bonus_damage": 9,
+      "bonus_speed": 16
+    },
+    {
+      "id": "wandering_explorer",
+      "display_name": "Explorador Errante",
+      "title": "Acróbata de los Umbrales",
+      "description": "Experto en infiltración, saltos acrobáticos y detección de salas secretas.",
+      "select_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "preview_sprite": "res://assets/images/characters/protagonist/protagonist_preview.png",
+      "game_sprite": "res://assets/images/characters/protagonist/protagonist_idle_0.png",
+      "bonus_hp": 5,
+      "bonus_damage": 4,
+      "bonus_speed": 42
+    }
+  ],
+  "family": [
+    {
+      "id": "elena",
+      "name": "Elena",
+      "relation": "Pareja del Protagonista",
+      "description": "Capturada por Vane para quebrar la voluntad del protagonista.",
+      "sprite": "res://assets/images/characters/allies/elena_normal.png",
+      "prisoner_sprite": "res://assets/images/characters/allies/elena_prisoner.png",
+      "rescued_sprite": "res://assets/images/characters/allies/elena_rescued.png",
+      "portrait": "res://assets/images/characters/allies/elena_portrait.png"
+    },
+    {
+      "id": "carmen",
+      "name": "Doña Carmen",
+      "relation": "Madre del Protagonista",
+      "description": "Pilar de esperanza de la familia; recluida en las fortalezas de Vane.",
+      "sprite": "res://assets/images/characters/allies/carmen_normal.png",
+      "prisoner_sprite": "res://assets/images/characters/allies/carmen_prisoner.png",
+      "mourning_sprite": "res://assets/images/characters/allies/carmen_mourning.png",
+      "portrait": "res://assets/images/characters/allies/carmen_portrait.png"
+    }
+  ],
+  "allies": [
+    {
+      "id": "marcus",
+      "name": "Marcus, El Escudo de Acero",
+      "role": "Defensor de Vanguardia",
+      "backstory": "Ex-soldado de la guardia que perdió a su familia en el Bucle y juró proteger la expedición.",
+      "special_ability": "Barrera Blindada: Absorbe impactos masivos en combate contra jefes.",
+      "sprite": "res://assets/images/characters/allies/marcus.png",
+      "portrait": "res://assets/images/characters/allies/marcus.png"
+    },
+    {
+      "id": "sora",
+      "name": "Sora, La Ingeniera Clandestina",
+      "role": "Especialista Tecnológica",
+      "backstory": "Genio de sistemas que descubrió cómo hackear los terminales de vigilancia de San Vesper.",
+      "special_ability": "Desactivación Remota: Desarma trampas y abre rutas secretas.",
+      "sprite": "res://assets/images/characters/allies/sora.png",
+      "portrait": "res://assets/images/characters/allies/sora.png"
+    },
+    {
+      "id": "valeria",
+      "name": "Valeria, La Cirujana Rebelde",
+      "role": "Médica de Campo",
+      "backstory": "Antigua asistente en el hospital que desertó tras ver los experimentos de Vane.",
+      "special_ability": "Botiquín Táctico: Restaura salud y previene la muerte de compañeros.",
+      "sprite": "res://assets/images/characters/allies/valeria.png",
+      "portrait": "res://assets/images/characters/allies/valeria.png"
+    },
+    {
+      "id": "dante",
+      "name": "Dante, El Rastreador Silencioso",
+      "role": "Explorador de Minas",
+      "backstory": "Criado en los túneles subterráneos; conoce cada pasaje secreto del mundo.",
+      "special_ability": "Brújula Oculta: Alerta de pasajes secretos y notas ocultas de terror.",
+      "sprite": "res://assets/images/characters/allies/dante.png",
+      "portrait": "res://assets/images/characters/allies/dante.png"
+    }
+  ],
+  "antagonist": {
+    "id": "vane",
+    "name": "Vane, El Señor del Bucle",
+    "role": "Antagonista Principal",
+    "description": "Carcelero cósmico que reinicia la pesadilla temporal cada vez que un protagonista fracasa.",
+    "sprite": "res://assets/images/characters/villain/vane_normal.png",
+    "combat_sprite": "res://assets/images/characters/villain/vane_combat.png",
+    "phase2_sprite": "res://assets/images/characters/villain/vane_phase2.png",
+    "final_sprite": "res://assets/images/characters/villain/vane_final.png",
+    "cosmic_sprite": "res://assets/images/characters/villain/vane_cosmic.png"
+  }
+}

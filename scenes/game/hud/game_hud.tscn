@@ -1,0 +1,653 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game/game_hud.gd" id="1_script"]
+
+[node name="GameHUD" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_script")
+
+[node name="TopLeftLives" type="MarginContainer" parent="."]
+anchors_preset = 0
+offset_left = 14.0
+offset_top = 12.0
+offset_right = 230.0
+offset_bottom = 64.0
+mouse_filter = 2
+
+[node name="LivesPanel" type="PanelContainer" parent="TopLeftLives"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBox" type="HBoxContainer" parent="TopLeftLives/LivesPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+mouse_filter = 2
+
+[node name="HeartsBox" type="HBoxContainer" parent="TopLeftLives/LivesPanel/HBox"]
+layout_mode = 2
+theme_override_constants/separation = 5
+alignment = 1
+mouse_filter = 2
+
+[node name="InvulnBadge" type="Label" parent="TopLeftLives/LivesPanel/HBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.42, 1)
+theme_override_font_sizes/font_size = 12
+text = "🛡 INVULN"
+
+[node name="BottomLeftHealth" type="MarginContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -84.0
+offset_right = 338.0
+offset_bottom = -14.0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="HealthPanel" type="PanelContainer" parent="BottomLeftHealth"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBox" type="HBoxContainer" parent="BottomLeftHealth/HealthPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+mouse_filter = 2
+
+[node name="WeaponIcon" type="TextureRect" parent="BottomLeftHealth/HealthPanel/HBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="BarsVBox" type="VBoxContainer" parent="BottomLeftHealth/HealthPanel/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+alignment = 1
+mouse_filter = 2
+
+[node name="BarMount" type="Control" parent="BottomLeftHealth/HealthPanel/HBox/BarsVBox"]
+custom_minimum_size = Vector2(216, 20)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="InfoRow" type="HBoxContainer" parent="BottomLeftHealth/HealthPanel/HBox/BarsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+mouse_filter = 2
+
+[node name="HPLabel" type="Label" parent="BottomLeftHealth/HealthPanel/HBox/BarsVBox/InfoRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 1)
+theme_override_font_sizes/font_size = 12
+text = "100 / 100"
+
+[node name="WeaponStateLabel" type="Label" parent="BottomLeftHealth/HealthPanel/HBox/BarsVBox/InfoRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 0.95)
+theme_override_font_sizes/font_size = 11
+text = "Desarmado"
+horizontal_alignment = 2
+clip_text = true
+
+[node name="TopRightPause" type="MarginContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -74.0
+offset_top = 12.0
+offset_right = -14.0
+offset_bottom = 58.0
+grow_horizontal = 0
+
+[node name="BtnPause" type="Button" parent="TopRightPause"]
+custom_minimum_size = Vector2(96, 38)
+layout_mode = 2
+tooltip_text = "Pausa [ESC]"
+text = "PAUSA"
+
+[node name="MidRightHud" type="MarginContainer" parent="."]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -168.0
+offset_top = -84.0
+offset_right = -14.0
+offset_bottom = 84.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="MidRightHud"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+mouse_filter = 2
+
+[node name="ScorePanel" type="PanelContainer" parent="MidRightHud/VBox"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="MidRightHud/VBox/ScorePanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+mouse_filter = 2
+
+[node name="Caption" type="Label" parent="MidRightHud/VBox/ScorePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 0.92)
+theme_override_font_sizes/font_size = 10
+text = "PUNTUACIÓN"
+horizontal_alignment = 2
+
+[node name="ScoreLabel" type="Label" parent="MidRightHud/VBox/ScorePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 1)
+theme_override_font_sizes/font_size = 18
+text = "0"
+horizontal_alignment = 2
+
+[node name="ScoreDeltaLabel" type="Label" parent="MidRightHud/VBox/ScorePanel/VBox"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.36, 1)
+theme_override_font_sizes/font_size = 11
+text = "+0"
+horizontal_alignment = 2
+
+[node name="SpecialPanel" type="PanelContainer" parent="MidRightHud/VBox"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="MidRightHud/VBox/SpecialPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+mouse_filter = 2
+
+[node name="SpecialTitle" type="Label" parent="MidRightHud/VBox/SpecialPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.88, 1.0, 0.96)
+theme_override_font_sizes/font_size = 10
+text = "ESPECIAL [X]"
+horizontal_alignment = 2
+
+[node name="SpecialBar" type="ProgressBar" parent="MidRightHud/VBox/SpecialPanel/VBox"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="SpecialLabel" type="Label" parent="MidRightHud/VBox/SpecialPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.96, 1.0, 1)
+theme_override_font_sizes/font_size = 12
+text = "LISTO"
+horizontal_alignment = 2
+
+[node name="BottomRightTimer" type="MarginContainer" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -168.0
+offset_top = -62.0
+offset_right = -14.0
+offset_bottom = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="TimerPanel" type="PanelContainer" parent="BottomRightTimer"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBox" type="HBoxContainer" parent="BottomRightTimer/TimerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 2
+mouse_filter = 2
+
+[node name="ClockTag" type="Label" parent="BottomRightTimer/TimerPanel/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 0.92)
+theme_override_font_sizes/font_size = 11
+text = "TIEMPO"
+
+[node name="TimeLabel" type="Label" parent="BottomRightTimer/TimerPanel/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 1)
+theme_override_font_sizes/font_size = 15
+text = "00:00"
+
+[node name="ChapterIntroBanner" type="MarginContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 20.0
+offset_bottom = 128.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 260
+theme_override_constants/margin_right = 260
+
+[node name="Panel" type="PanelContainer" parent="ChapterIntroBanner"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="ChapterIntroBanner/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 3
+alignment = 1
+mouse_filter = 2
+
+[node name="ChapterLabel" type="Label" parent="ChapterIntroBanner/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 12
+text = "CAPÍTULO I • SECTOR 1"
+horizontal_alignment = 1
+
+[node name="WorldLabel" type="Label" parent="ChapterIntroBanner/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 1)
+theme_override_font_sizes/font_size = 20
+text = "EL BOSQUE DE LOS PRIMEROS ECOS"
+horizontal_alignment = 1
+
+[node name="MissionLabel" type="Label" parent="ChapterIntroBanner/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.82, 0.90, 0.92)
+theme_override_font_sizes/font_size = 12
+text = "Exploración 1"
+horizontal_alignment = 1
+
+[node name="ControlsHint" type="MarginContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -280.0
+offset_top = -36.0
+offset_right = 280.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="ControlsHint"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0.86, 0.82, 0.86)
+theme_override_colors/font_shadow_color = Color(0.04, 0.04, 0.06, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 11
+text = "[←/→] Mover | [ESPACIO] Saltar | [Z] Atacar | [V] Pesado | [Shift] Esquiva | [X] Especial"
+horizontal_alignment = 1
+
+[node name="BossBarMargin" type="MarginContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 14.0
+offset_bottom = 86.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 260
+theme_override_constants/margin_right = 260
+
+[node name="BossPanel" type="PanelContainer" parent="BossBarMargin"]
+visible = false
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="BossBarMargin/BossPanel"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BossTitle" type="Label" parent="BossBarMargin/BossPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+text = "Jefe"
+horizontal_alignment = 1
+
+[node name="BossHPBar" type="ProgressBar" parent="BossBarMargin/BossPanel/VBox"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+show_percentage = false
+
+[node name="BossPhaseLabel" type="Label" parent="BossBarMargin/BossPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "FASE 1"
+horizontal_alignment = 1
+
+[node name="PauseOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="PauseOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.74)
+
+[node name="Center" type="CenterContainer" parent="PauseOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="PauseOverlay/Center"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="PauseOverlay/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 24
+text = "JUEGO EN PAUSA"
+horizontal_alignment = 1
+
+[node name="BtnResume" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "CONTINUAR"
+
+[node name="BtnInventory" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "INVENTARIO"
+
+[node name="BtnSkills" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "HABILIDADES"
+
+[node name="BtnSettings" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "CONFIGURACIÓN"
+
+[node name="BtnSaveNow" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "GUARDAR PARTIDA"
+
+[node name="BtnRestart" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "REINICIAR NIVEL"
+
+[node name="BtnMenu" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "VOLVER AL MENÚ PRINCIPAL"
+
+[node name="BtnExit" type="Button" parent="PauseOverlay/Center/Panel/VBox"]
+layout_mode = 2
+text = "SALIR"
+
+[node name="VictoryOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="VictoryOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.04, 0.07, 0.8)
+
+[node name="Center" type="CenterContainer" parent="VictoryOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="VictoryOverlay/Center"]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="VictoryOverlay/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TitleLabel" type="Label" parent="VictoryOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 24
+text = "¡NIVEL COMPLETADO!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="StatsLabel" type="Label" parent="VictoryOverlay/Center/Panel/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnRow" type="HBoxContainer" parent="VictoryOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnNextLevel" type="Button" parent="VictoryOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SIGUIENTE NIVEL"
+
+[node name="BtnAtlas" type="Button" parent="VictoryOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ATLAS DE MAPAS"
+
+[node name="GameOverOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="GameOverOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.01, 0.02, 0.82)
+
+[node name="Center" type="CenterContainer" parent="GameOverOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="GameOverOverlay/Center"]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="GameOverOverlay/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="GameOverOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.25, 0.3, 1)
+theme_override_font_sizes/font_size = 34
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="StatsLabel" type="Label" parent="GameOverOverlay/Center/Panel/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnRow" type="HBoxContainer" parent="GameOverOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnRetry" type="Button" parent="GameOverOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "REINTENTAR"
+
+[node name="BtnLoadSave" type="Button" parent="GameOverOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ÚLTIMO GUARDADO"
+
+[node name="BtnMenu" type="Button" parent="GameOverOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "MENÚ"
+
+[node name="BtnExit" type="Button" parent="GameOverOverlay/Center/Panel/VBox/BtnRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SALIR"
+
+[node name="NoteOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="NoteOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.02, 0.04, 0.78)
+
+[node name="Center" type="CenterContainer" parent="NoteOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="NoteOverlay/Center"]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="NoteOverlay/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="NoteOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 20
+text = "Nota"
+
+[node name="MetaLabel" type="Label" parent="NoteOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.75, 0.88, 1)
+theme_override_font_sizes/font_size = 12
+
+[node name="ContentLabel" type="Label" parent="NoteOverlay/Center/Panel/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="BtnCloseNote" type="Button" parent="NoteOverlay/Center/Panel/VBox"]
+custom_minimum_size = Vector2(180, 38)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "GUARDAR Y CERRAR"
+
+[node name="DecisionOverlay" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="DecisionOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.02, 0.06, 0.82)
+
+[node name="Center" type="CenterContainer" parent="DecisionOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="DecisionOverlay/Center"]
+custom_minimum_size = Vector2(620, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="DecisionOverlay/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="Label" parent="DecisionOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 20
+text = "DECISIÓN CRÍTICA DE HISTORIA"
+horizontal_alignment = 1
+
+[node name="ContextLabel" type="Label" parent="DecisionOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.80, 0.85, 0.94, 1)
+autowrap_mode = 2
+
+[node name="PromptLabel" type="Label" parent="DecisionOverlay/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.55, 1)
+autowrap_mode = 2
+
+[node name="BtnOptionA" type="Button" parent="DecisionOverlay/Center/Panel/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Opción A"
+autowrap_mode = 2
+
+[node name="BtnOptionB" type="Button" parent="DecisionOverlay/Center/Panel/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Opción B"
+autowrap_mode = 2

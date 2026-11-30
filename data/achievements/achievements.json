@@ -1,0 +1,204 @@
+{
+  "achievements": [
+    {
+      "id": "ach_first_step",
+      "title": "Primer Paso",
+      "description": "Inicia tu aventura adentrándote en el Bosque.",
+      "category": "STORY",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 100,
+      "reward_points": 1
+    },
+    {
+      "id": "ach_rescue_partner",
+      "title": "Lazo Inquebrantable",
+      "description": "Rescata a Elena de las garras de la Ciudadela.",
+      "category": "STORY",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 1000,
+      "reward_points": 5
+    },
+    {
+      "id": "ach_rescue_mother",
+      "title": "Amor de Madre",
+      "description": "Encuentra y pon a salvo a Doña Carmen.",
+      "category": "STORY",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 1000,
+      "reward_points": 5
+    },
+    {
+      "id": "ach_no_one_left_behind",
+      "title": "Sin Dejar a Nadie Atrás",
+      "description": "Consigue que todos los miembros del equipo sobrevivan.",
+      "category": "STORY",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 2000,
+      "reward_points": 10
+    },
+    {
+      "id": "ach_explorer",
+      "title": "Explorador Intrépido",
+      "description": "Completa los primeros 5 mapas de la aventura.",
+      "category": "EXPLORATION",
+      "secret": false,
+      "target": 5,
+      "reward_exp": 500,
+      "reward_points": 2
+    },
+    {
+      "id": "ach_all_maps",
+      "title": "Todos los Mapas",
+      "description": "Descubre y completa los 10 mapas principales.",
+      "category": "EXPLORATION",
+      "secret": false,
+      "target": 10,
+      "reward_exp": 2500,
+      "reward_points": 10
+    },
+    {
+      "id": "ach_secret_hunter",
+      "title": "Cazador de Secretos",
+      "description": "Descubre 10 notas o habitaciones secretas de terror.",
+      "category": "SECRETS",
+      "secret": false,
+      "target": 10,
+      "reward_exp": 1200,
+      "reward_points": 5
+    },
+    {
+      "id": "ach_all_secrets",
+      "title": "Todos los Secretos",
+      "description": "Desbloquea los 5 mapas secretos del bucle.",
+      "category": "SECRETS",
+      "secret": true,
+      "target": 5,
+      "reward_exp": 3000,
+      "reward_points": 15
+    },
+    {
+      "id": "ach_combat_master",
+      "title": "Maestro del Combate",
+      "description": "Derrota a 100 enemigos comunes.",
+      "category": "COMBAT",
+      "secret": false,
+      "target": 100,
+      "reward_exp": 800,
+      "reward_points": 3
+    },
+    {
+      "id": "ach_boss_slayer",
+      "title": "Azote de Titanes",
+      "description": "Derrota a los 10 jefes de sector.",
+      "category": "BOSSES",
+      "secret": false,
+      "target": 10,
+      "reward_exp": 2000,
+      "reward_points": 8
+    },
+    {
+      "id": "ach_secret_boss_hunter",
+      "title": "Vencedor de Pesadillas",
+      "description": "Derrota a los 5 jefes de los mapas secretos.",
+      "category": "BOSSES",
+      "secret": true,
+      "target": 5,
+      "reward_exp": 4000,
+      "reward_points": 15
+    },
+    {
+      "id": "ach_survivor",
+      "title": "Superviviente",
+      "description": "Sobrevive a un nivel con menos del 10% de salud.",
+      "category": "SURVIVAL",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 300,
+      "reward_points": 2
+    },
+    {
+      "id": "ach_skill_master",
+      "title": "Poder Máximo",
+      "description": "Desbloquea todas las habilidades de una rama del árbol.",
+      "category": "SKILLS",
+      "secret": false,
+      "target": 4,
+      "reward_exp": 1500,
+      "reward_points": 5
+    },
+    {
+      "id": "ach_full_team",
+      "title": "El Equipo Completo",
+      "description": "Recluta a todos los aliados disponibles para la causa.",
+      "category": "STORY",
+      "secret": false,
+      "target": 4,
+      "reward_exp": 1000,
+      "reward_points": 5
+    },
+    {
+      "id": "ach_good_ending",
+      "title": "Unidos hasta el Final",
+      "description": "Alcanza el Desenlace Bueno con tu familia a salvo.",
+      "category": "ENDINGS",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 3000,
+      "reward_points": 10
+    },
+    {
+      "id": "ach_tragic_ending",
+      "title": "El Último Sacrificio",
+      "description": "Descubre el final trágico y la venganza del equipo.",
+      "category": "ENDINGS",
+      "secret": true,
+      "target": 1,
+      "reward_exp": 3000,
+      "reward_points": 10
+    },
+    {
+      "id": "ach_loop_ending",
+      "title": "El Bucle Infinito",
+      "description": "Experimenta el final oscuro y el triunfo de Vane.",
+      "category": "ENDINGS",
+      "secret": true,
+      "target": 1,
+      "reward_exp": 3000,
+      "reward_points": 10
+    },
+    {
+      "id": "ach_perfect_ending",
+      "title": "El Futuro Perfecto",
+      "description": "Alcanza el 100% de maestría, la boda y el epílogo familiar.",
+      "category": "ENDINGS",
+      "secret": true,
+      "target": 1,
+      "reward_exp": 10000,
+      "reward_points": 50
+    },
+    {
+      "id": "ach_first_boss",
+      "title": "Primer Guardián Caído",
+      "description": "Derrota al Guardián del Bosque en el Nivel 20.",
+      "category": "BOSSES",
+      "secret": false,
+      "target": 1,
+      "reward_exp": 400,
+      "reward_points": 2
+    },
+    {
+      "id": "ach_collector",
+      "title": "Coleccionista del Bucle",
+      "description": "Reúne 10 objetos distintos en tu inventario.",
+      "category": "COLLECTIBLES",
+      "secret": false,
+      "target": 10,
+      "reward_exp": 600,
+      "reward_points": 3
+    }
+  ]
+}

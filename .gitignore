@@ -1,0 +1,19 @@
+# Godot engine cache and local files
+.godot/
+exports/
+release-artifacts/
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Save data and player profiles
+**/saves/**
+**/savegames/**
+**/profiles/**
+**/user_data/**
+*.save
+*.sav

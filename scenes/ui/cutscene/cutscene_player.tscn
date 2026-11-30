@@ -1,0 +1,114 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/cutscene_player.gd" id="1_script"]
+
+[node name="CutscenePlayer" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="BgTexture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TopLetterbox" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 52.0
+grow_horizontal = 2
+color = Color(0, 0, 0, 0.92)
+
+[node name="TopBar" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 52.0
+grow_horizontal = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_right = 24
+
+[node name="TopHBox" type="HBoxContainer" parent="TopBar"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="TopBar/TopHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+theme_override_font_sizes/font_size = 16
+text = "Cinemática"
+vertical_alignment = 1
+
+[node name="BtnSkip" type="Button" parent="TopBar/TopHBox"]
+custom_minimum_size = Vector2(150, 32)
+layout_mode = 2
+text = "SALTAR ESCENA"
+
+[node name="DialogueMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -180.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 36
+theme_override_constants/margin_right = 36
+theme_override_constants/margin_bottom = 24
+
+[node name="DialoguePanel" type="PanelContainer" parent="DialogueMargin"]
+layout_mode = 2
+
+[node name="HBox" type="HBoxContainer" parent="DialogueMargin/DialoguePanel"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="SpeakerBox" type="VBoxContainer" parent="DialogueMargin/DialoguePanel/HBox"]
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+alignment = 1
+
+[node name="PortraitTexture" type="TextureRect" parent="DialogueMargin/DialoguePanel/HBox/SpeakerBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(88, 88)
+layout_mode = 2
+size_flags_horizontal = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SpeakerLabel" type="Label" parent="DialogueMargin/DialoguePanel/HBox/SpeakerBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+theme_override_font_sizes/font_size = 18
+text = "Personaje"
+
+[node name="EmotionLabel" type="Label" parent="DialogueMargin/DialoguePanel/HBox/SpeakerBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.68, 0.98, 1)
+theme_override_font_sizes/font_size = 12
+text = "[NEUTRAL]"
+
+[node name="TextLabel" type="Label" parent="DialogueMargin/DialoguePanel/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 16
+text = "Texto..."
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnNext" type="Button" parent="DialogueMargin/DialoguePanel/HBox"]
+custom_minimum_size = Vector2(150, 44)
+layout_mode = 2
+size_flags_vertical = 4
+text = "CONTINUAR ▶"

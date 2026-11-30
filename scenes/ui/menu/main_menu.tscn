@@ -1,0 +1,525 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/images/backgrounds/bg_eclipse_menu.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/images/ui/logo.png" id="3_logo"]
+[ext_resource type="Shader" path="res://assets/shaders/vignette_horror.gdshader" id="4_shader"]
+
+[sub_resource type="Gradient" id="Gradient_corona"]
+offsets = PackedFloat32Array(0.0, 0.45, 0.78, 1.0)
+colors = PackedColorArray(0.95, 0.72, 0.30, 0.36, 0.61, 0.13, 0.20, 0.24, 0.20, 0.08, 0.12, 0.08, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_corona"]
+gradient = SubResource("Gradient_corona")
+width = 384
+height = 384
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0.0)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_embers"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(640, 360, 1)
+direction = Vector3(0.18, -1, 0)
+spread = 24.0
+initial_velocity_min = 10.0
+initial_velocity_max = 32.0
+gravity = Vector3(0, -5, 0)
+scale_min = 1.4
+scale_max = 3.4
+color = Color(0.86, 0.64, 0.28, 0.45)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_menu_vig"]
+shader = ExtResource("4_shader")
+shader_parameter/vignette_intensity = 0.48
+shader_parameter/vignette_softness = 0.62
+shader_parameter/tint_color = Color(0.03, 0.025, 0.045, 1)
+shader_parameter/flicker_amount = 0.04
+
+[sub_resource type="Animation" id="Animation_eclipse_drift"]
+resource_name = "eclipse_drift"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BackdropStage/BgLayer:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-10, -6), Vector2(10, 4), Vector2(-10, -6)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BackdropStage/BgLayer/CoronaGlow:modulate")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.65), Color(1, 1, 1, 1.0), Color(1, 1, 1, 0.65)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("BackdropStage/MistLayer:modulate")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 5, 10),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.25), Color(1, 1, 1, 0.48), Color(1, 1, 1, 0.25)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_eclipse"]
+_data = {
+"eclipse_drift": SubResource("Animation_eclipse_drift")
+}
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="BackdropStage" type="Node2D" parent="."]
+
+[node name="BgLayer" type="Node2D" parent="BackdropStage"]
+position = Vector2(-10, -6)
+
+[node name="BgTexture" type="TextureRect" parent="BackdropStage/BgLayer"]
+offset_left = -28.0
+offset_top = -18.0
+offset_right = 1320.0
+offset_bottom = 748.0
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CoronaGlow" type="Sprite2D" parent="BackdropStage/BgLayer"]
+modulate = Color(1, 1, 1, 0.85)
+position = Vector2(936, 172)
+scale = Vector2(1.45, 1.45)
+texture = SubResource("GradientTexture2D_corona")
+
+[node name="MistLayer" type="ColorRect" parent="BackdropStage"]
+modulate = Color(1, 1, 1, 0.35)
+offset_left = -20.0
+offset_top = 490.0
+offset_right = 1300.0
+offset_bottom = 730.0
+mouse_filter = 2
+color = Color(0.08, 0.07, 0.11, 0.42)
+
+[node name="EmberParticles" type="GPUParticles2D" parent="BackdropStage"]
+position = Vector2(640, 410)
+amount = 46
+process_material = SubResource("ParticleProcessMaterial_embers")
+lifetime = 4.8
+
+[node name="MenuAnimPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_eclipse")
+}
+
+[node name="VignetteOverlay" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_menu_vig")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="RightShowcase" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.43
+anchor_top = 0.12
+anchor_right = 0.96
+anchor_bottom = 0.68
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TitleVBox" type="VBoxContainer" parent="RightShowcase"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+mouse_filter = 2
+
+[node name="LogoTexture" type="TextureRect" parent="RightShowcase/TitleVBox"]
+custom_minimum_size = Vector2(560, 176)
+layout_mode = 2
+size_flags_horizontal = 8
+texture = ExtResource("3_logo")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="TitleDivider" type="ColorRect" parent="RightShowcase/TitleVBox"]
+custom_minimum_size = Vector2(360, 2)
+layout_mode = 2
+size_flags_horizontal = 8
+color = Color(0.79, 0.61, 0.26, 0.65)
+mouse_filter = 2
+
+[node name="TaglineLabel" type="Label" parent="RightShowcase/TitleVBox"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 0.94)
+theme_override_colors/font_shadow_color = Color(0.04, 0.04, 0.06, 0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 15
+text = "Cuando el sol muere tras la ciudadela, solo queda cruzar el último umbral."
+horizontal_alignment = 2
+autowrap_mode = 2
+
+[node name="BottomLeftNav" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = -32.0
+offset_right = 414.0
+offset_bottom = -32.0
+grow_vertical = 0
+
+[node name="NavVBox" type="VBoxContainer" parent="BottomLeftNav"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="PrimaryButtons" type="VBoxContainer" parent="BottomLeftNav/NavVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnContinue" type="Button" parent="BottomLeftNav/NavVBox/PrimaryButtons"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "CONTINUAR"
+alignment = 0
+
+[node name="BtnNewGame" type="Button" parent="BottomLeftNav/NavVBox/PrimaryButtons"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "NUEVA PARTIDA"
+alignment = 0
+
+[node name="BtnSettings" type="Button" parent="BottomLeftNav/NavVBox/PrimaryButtons"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "CONFIGURACIÓN"
+alignment = 0
+
+[node name="BtnExit" type="Button" parent="BottomLeftNav/NavVBox/PrimaryButtons"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "SALIR"
+alignment = 0
+
+[node name="DiaryDock" type="VBoxContainer" parent="BottomLeftNav/NavVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="DockSep" type="HSeparator" parent="BottomLeftNav/NavVBox/DiaryDock"]
+layout_mode = 2
+
+[node name="SlotRow" type="HBoxContainer" parent="BottomLeftNav/NavVBox/DiaryDock"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SlotOpt" type="OptionButton" parent="BottomLeftNav/NavVBox/DiaryDock/SlotRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SummaryLabel" type="Label" parent="BottomLeftNav/NavVBox/DiaryDock/SlotRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 0.95)
+theme_override_font_sizes/font_size = 12
+text = "Nv.1 • 0/200"
+
+[node name="UnlockedRow" type="HBoxContainer" parent="BottomLeftNav/NavVBox/DiaryDock"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BtnMaps" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Atlas de Mundos"
+text = ""
+
+[node name="BtnInventory" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Inventario"
+text = ""
+
+[node name="BtnWeapons" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Armas"
+text = ""
+
+[node name="BtnSkills" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Habilidades"
+text = ""
+
+[node name="BtnAchievements" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Logros"
+text = ""
+
+[node name="BtnEndings" type="Button" parent="BottomLeftNav/NavVBox/DiaryDock/UnlockedRow"]
+custom_minimum_size = Vector2(44, 42)
+layout_mode = 2
+tooltip_text = "Crónica de Finales"
+text = ""
+
+[node name="FooterSep" type="HSeparator" parent="BottomLeftNav/NavVBox"]
+layout_mode = 2
+
+[node name="FooterRow" type="HBoxContainer" parent="BottomLeftNav/NavVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnCredits" type="Button" parent="BottomLeftNav/NavVBox/FooterRow"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "Créditos"
+
+[node name="VerLabel" type="Label" parent="BottomLeftNav/NavVBox/FooterRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.62, 0.58, 0.85)
+theme_override_font_sizes/font_size = 11
+text = "ECLIPSE • Godot 4.7.2"
+vertical_alignment = 1
+
+[node name="IntroCurtain" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.043, 0.047, 0.071, 1)
+
+[node name="NewGameModal" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="NewGameModal"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.02, 0.04, 0.8)
+
+[node name="Center" type="CenterContainer" parent="NewGameModal"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="NewGameModal/Center"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="NewGameModal/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="NewGameModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 20
+text = "INICIAR NUEVA CAMPAÑA"
+horizontal_alignment = 1
+
+[node name="WarnLabel" type="Label" parent="NewGameModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.84, 1)
+theme_override_font_sizes/font_size = 13
+text = "Elige una ranura de guardado, tu estilo de héroe y un nombre opcional para comenzar el prólogo."
+autowrap_mode = 2
+
+[node name="Grid" type="GridContainer" parent="NewGameModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="LblSlot" type="Label" parent="NewGameModal/Center/Panel/VBox/Grid"]
+layout_mode = 2
+text = "Ranura de Guardado:"
+
+[node name="OptNewSlot" type="OptionButton" parent="NewGameModal/Center/Panel/VBox/Grid"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LblAlias" type="Label" parent="NewGameModal/Center/Panel/VBox/Grid"]
+layout_mode = 2
+text = "Nombre del Viajero:"
+
+[node name="AliasEdit" type="LineEdit" parent="NewGameModal/Center/Panel/VBox/Grid"]
+custom_minimum_size = Vector2(280, 38)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 2
+text = "Viajero"
+placeholder_text = "Escribe tu nombre (ej. Mateo)"
+max_length = 28
+caret_blink = true
+caret_blink_interval = 0.5
+select_all_on_focus = true
+
+[node name="LblClass" type="Label" parent="NewGameModal/Center/Panel/VBox/Grid"]
+layout_mode = 2
+text = "Estilo de Combate:"
+
+[node name="StylePickRow" type="HBoxContainer" parent="NewGameModal/Center/Panel/VBox/Grid"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="OptNewClass" type="OptionButton" parent="NewGameModal/Center/Panel/VBox/Grid/StylePickRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BtnExploreStyles" type="Button" parent="NewGameModal/Center/Panel/VBox/Grid/StylePickRow"]
+custom_minimum_size = Vector2(146, 36)
+layout_mode = 2
+text = "10 ESTILOS ›"
+
+[node name="StyleSummaryLabel" type="Label" parent="NewGameModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+autowrap_mode = 2
+text = "Estilo equilibrado de esgrima ágil y contraataque."
+
+[node name="BtnRow" type="HBoxContainer" parent="NewGameModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnCancelNew" type="Button" parent="NewGameModal/Center/Panel/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CANCELAR"
+
+[node name="BtnConfirmNew" type="Button" parent="NewGameModal/Center/Panel/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "COMENZAR PRÓLOGO"
+
+[node name="ExitConfirmModal" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="ExitConfirmModal"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.02, 0.04, 0.8)
+
+[node name="Center" type="CenterContainer" parent="ExitConfirmModal"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="ExitConfirmModal/Center"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="ExitConfirmModal/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="ExitConfirmModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.79, 0.61, 0.26, 1)
+theme_override_font_sizes/font_size = 20
+text = "¿ABANDONAR EL UMBRAL?"
+horizontal_alignment = 1
+
+[node name="Msg" type="Label" parent="ExitConfirmModal/Center/Panel/VBox"]
+layout_mode = 2
+text = "Tu campaña actual se guardará antes de cerrar ECLIPSE: El Último Umbral."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BtnRow" type="HBoxContainer" parent="ExitConfirmModal/Center/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnCancelExit" type="Button" parent="ExitConfirmModal/Center/Panel/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "VOLVER"
+
+[node name="BtnConfirmExit" type="Button" parent="ExitConfirmModal/Center/Panel/VBox/BtnRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SALIR DEL JUEGO"
+
+[node name="CreditsDialog" type="AcceptDialog" parent="."]
+title = "Créditos — ECLIPSE: El Último Umbral"
+initial_position = 2
+size = Vector2i(500, 260)
+dialog_text = "ECLIPSE: El Último Umbral
+Desarrollado nativamente en Godot Engine 4.7.2 + GDScript.
+
+Estudio: Eclipse Studio.
+Paquete de Recursos Medievales: Claw&Blade (Spirit Claw Free License).
+Banda Sonora Original: Composición orquestal oscura multi-bioma."

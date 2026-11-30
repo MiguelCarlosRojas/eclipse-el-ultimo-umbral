@@ -1,0 +1,2223 @@
+{
+  "skills": [
+    {
+      "id": "surv_1",
+      "name": "Piel Curtida",
+      "description": "+25 a la Salud Máxima del héroe.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "max_hp_flat",
+      "effect_value": 25.0,
+      "synergy_styles": [
+        "threshold_guardian",
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "surv_2",
+      "name": "Regeneración del Umbral",
+      "description": "Recupera 5 de Salud cada 10 segundos en combate.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 2,
+      "cost": 1,
+      "required": "surv_1",
+      "required_level": 2,
+      "effect_type": "regen_flat",
+      "effect_value": 5.0,
+      "synergy_styles": [
+        "threshold_guardian",
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "surv_3",
+      "name": "Voluntad Inquebrantable",
+      "description": "Reduce un 15% todo el daño recibido.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 3,
+      "cost": 2,
+      "required": "surv_2",
+      "required_level": 3,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "threshold_guardian",
+        "tactical_sentinel"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "surv_4",
+      "name": "Último Aliento",
+      "description": "Sobrevive una vez por nivel con 30 HP ante golpe mortal.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 4,
+      "cost": 2,
+      "required": "surv_3",
+      "required_level": 5,
+      "effect_type": "last_breath_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "crimson_berserker",
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "surv_5",
+      "name": "Sangre Férrea",
+      "description": "+20 a la Salud Máxima adicional.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 2,
+      "cost": 1,
+      "required": "surv_1",
+      "required_level": 2,
+      "effect_type": "max_hp_flat",
+      "effect_value": 20.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "surv_6",
+      "name": "Templanza Celular",
+      "description": "Reduce 30% la duración de quemadura y congelación.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 3,
+      "cost": 2,
+      "required": "surv_5",
+      "required_level": 4,
+      "effect_type": "status_resist_pct",
+      "effect_value": 0.3,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "surv_7",
+      "name": "Vigor de Hierro",
+      "description": "+30 a la Salud Máxima y +4 Defensa base.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 4,
+      "cost": 2,
+      "required": "surv_6",
+      "required_level": 6,
+      "effect_type": "max_hp_flat",
+      "effect_value": 30.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "surv_8",
+      "name": "Pulso Vital",
+      "description": "Acelera la regeneración pasiva en +4 HP por ciclo.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 4,
+      "cost": 2,
+      "required": "surv_2",
+      "required_level": 5,
+      "effect_type": "regen_flat",
+      "effect_value": 4.0,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "surv_9",
+      "name": "Resiliencia Abisal",
+      "description": "Reduce otro 8% el daño recibido de todas las fuentes.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 5,
+      "cost": 3,
+      "required": "surv_7",
+      "required_level": 8,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.08,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "surv_10",
+      "name": "Corazón Incansable",
+      "description": "Recupera +14 HP al derrotar enemigos enemigos élite.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 5,
+      "cost": 3,
+      "required": "surv_8",
+      "required_level": 9,
+      "effect_type": "kill_heal_hp",
+      "effect_value": 14.0,
+      "synergy_styles": [
+        "crimson_berserker"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "surv_11",
+      "name": "Fortaleza Somática",
+      "description": "+45 a la Salud Máxima del viajero.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 6,
+      "cost": 3,
+      "required": "surv_9",
+      "required_level": 11,
+      "effect_type": "max_hp_flat",
+      "effect_value": 45.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "surv_12",
+      "name": "Avatar Inmortal",
+      "description": "Reduce 12% daño recibido y duplica vigor en crisis.",
+      "branch": "SURVIVAL",
+      "branch_label": "Supervivencia",
+      "tier": 6,
+      "cost": 4,
+      "required": "surv_11",
+      "required_level": 14,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "threshold_guardian",
+        "abyss_watcher"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "com_1",
+      "name": "Fuerza Brutal",
+      "description": "+15 de Daño base permanente.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "damage_flat",
+      "effect_value": 15.0,
+      "synergy_styles": [
+        "duelist",
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "com_2",
+      "name": "Golpe Devastador",
+      "description": "Extiende el aturdimiento de tus golpes +0.55s.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 2,
+      "cost": 1,
+      "required": "com_1",
+      "required_level": 2,
+      "effect_type": "stun_add",
+      "effect_value": 0.55,
+      "synergy_styles": [
+        "threshold_guardian",
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "com_3",
+      "name": "Instinto Letal",
+      "description": "+20% de probabilidad de impacto crítico.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 3,
+      "cost": 2,
+      "required": "com_2",
+      "required_level": 3,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "duelist",
+        "shadow_hunter",
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "com_4",
+      "name": "Onda Expansiva",
+      "description": "Tu habilidad especial [X] libera onda expansiva AoE.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 4,
+      "cost": 2,
+      "required": "com_3",
+      "required_level": 5,
+      "effect_type": "special_shockwave_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "runic_arcanist",
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "com_5",
+      "name": "Impacto Pesado",
+      "description": "+14% daño con ataques pesados [V].",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 2,
+      "cost": 1,
+      "required": "com_1",
+      "required_level": 2,
+      "effect_type": "heavy_dmg_pct",
+      "effect_value": 0.14,
+      "synergy_styles": [
+        "threshold_guardian",
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "com_6",
+      "name": "Rompearmaduras",
+      "description": "+25% empuje e impacto contra enemigos blindados.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 3,
+      "cost": 2,
+      "required": "com_5",
+      "required_level": 4,
+      "effect_type": "heavy_dmg_pct",
+      "effect_value": 0.16,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "com_7",
+      "name": "Ejecución Implacable",
+      "description": "+22% daño contra enemigos por debajo del 35% de salud.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 4,
+      "cost": 2,
+      "required": "com_6",
+      "required_level": 6,
+      "effect_type": "execute_bonus_pct",
+      "effect_value": 0.22,
+      "synergy_styles": [
+        "crimson_berserker",
+        "blade_dancer"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "com_8",
+      "name": "Filo Crítico",
+      "description": "Aumenta el multiplicador de daño crítico en +25%.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 4,
+      "cost": 2,
+      "required": "com_3",
+      "required_level": 6,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "duelist",
+        "shadow_hunter"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "com_9",
+      "name": "Furia Imparable",
+      "description": "+12 de Daño base adicional.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 5,
+      "cost": 3,
+      "required": "com_7",
+      "required_level": 8,
+      "effect_type": "damage_flat",
+      "effect_value": 12.0,
+      "synergy_styles": [
+        "crimson_berserker"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "com_10",
+      "name": "Aturdimiento Sísmico",
+      "description": "+0.40s de aturdimiento adicional por golpe.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 5,
+      "cost": 3,
+      "required": "com_2",
+      "required_level": 7,
+      "effect_type": "stun_add",
+      "effect_value": 0.4,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "com_11",
+      "name": "Devastación Total",
+      "description": "Aumenta el daño crítico en +35% y +10% probabilidad.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 6,
+      "cost": 3,
+      "required": "com_8",
+      "required_level": 11,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.35,
+      "synergy_styles": [
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "com_12",
+      "name": "Señor de la Guerra",
+      "description": "+20 de Daño base y +18% daño a Jefes.",
+      "branch": "COMBAT",
+      "branch_label": "Combate y Fuerza",
+      "tier": 6,
+      "cost": 4,
+      "required": "com_9",
+      "required_level": 14,
+      "effect_type": "boss_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "abyss_watcher",
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "exp_1",
+      "name": "Ojo de Halcón",
+      "description": "+18 velocidad y detección temprana de peligros.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "speed_flat",
+      "effect_value": 18.0,
+      "synergy_styles": [
+        "wandering_explorer",
+        "shadow_hunter"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "exp_2",
+      "name": "Paso Ligero",
+      "description": "+55 puntos permanentes de velocidad de movimiento.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 2,
+      "cost": 1,
+      "required": "exp_1",
+      "required_level": 2,
+      "effect_type": "speed_flat",
+      "effect_value": 55.0,
+      "synergy_styles": [
+        "wandering_explorer",
+        "blade_dancer"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "exp_3",
+      "name": "Salto Doble",
+      "description": "Habilita doble salto en el aire y +15% de altura.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 3,
+      "cost": 2,
+      "required": "exp_2",
+      "required_level": 3,
+      "effect_type": "double_jump_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "wandering_explorer",
+        "void_monk"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "exp_4",
+      "name": "Sexto Sentido",
+      "description": "Detecta jefes, trampas y salas secretas.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 4,
+      "cost": 2,
+      "required": "exp_3",
+      "required_level": 4,
+      "effect_type": "boss_radar_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "exp_5",
+      "name": "Reflejos Rápidos",
+      "description": "Reduce 12% el enfriamiento de Esquiva [Shift].",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 2,
+      "cost": 1,
+      "required": "exp_1",
+      "required_level": 2,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "duelist",
+        "blade_dancer"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "exp_6",
+      "name": "Acrobacia Aérea",
+      "description": "+18% de daño en ataques ejecutados en el aire.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 3,
+      "cost": 2,
+      "required": "exp_3",
+      "required_level": 5,
+      "effect_type": "air_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "exp_7",
+      "name": "Cadencia Fluida",
+      "description": "Acelera la cadencia de ataque y combos en +12%.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 4,
+      "cost": 2,
+      "required": "exp_5",
+      "required_level": 6,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "blade_dancer",
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "exp_8",
+      "name": "Zancada Espectral",
+      "description": "+30 de velocidad adicional y menor fricción.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 4,
+      "cost": 2,
+      "required": "exp_2",
+      "required_level": 6,
+      "effect_type": "speed_flat",
+      "effect_value": 30.0,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "exp_9",
+      "name": "Evasión Maestra",
+      "description": "Reduce otro 16% la recarga de Esquiva [Shift].",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 5,
+      "cost": 3,
+      "required": "exp_7",
+      "required_level": 8,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.16,
+      "synergy_styles": [
+        "wandering_explorer",
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "exp_10",
+      "name": "Meteoro Descendente",
+      "description": "+24% de daño aéreo y +6% crítico.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 5,
+      "cost": 3,
+      "required": "exp_6",
+      "required_level": 9,
+      "effect_type": "air_dmg_pct",
+      "effect_value": 0.24,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "exp_11",
+      "name": "Viento del Umbral",
+      "description": "+16% velocidad de combo global.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 6,
+      "cost": 3,
+      "required": "exp_9",
+      "required_level": 11,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.16,
+      "synergy_styles": [
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "exp_12",
+      "name": "Velocidad Fantasma",
+      "description": "+35 velocidad y +8% crítico en movimiento.",
+      "branch": "AGILITY",
+      "branch_label": "Agilidad y Movimiento",
+      "tier": 6,
+      "cost": 4,
+      "required": "exp_11",
+      "required_level": 14,
+      "effect_type": "speed_flat",
+      "effect_value": 35.0,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "def_1",
+      "name": "Postura Firme",
+      "description": "+8 a la Defensa base permanente.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "defense_flat",
+      "effect_value": 8.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "def_2",
+      "name": "Chasis Reforzado",
+      "description": "+10 a la Defensa y +12 a la Salud Máxima.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 2,
+      "cost": 1,
+      "required": "def_1",
+      "required_level": 2,
+      "effect_type": "defense_flat",
+      "effect_value": 10.0,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "def_3",
+      "name": "Desvío Balístico",
+      "description": "Reduce un 12% el daño recibido de proyectiles.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 3,
+      "cost": 2,
+      "required": "def_2",
+      "required_level": 3,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.08,
+      "synergy_styles": [
+        "threshold_guardian",
+        "tactical_sentinel"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "def_4",
+      "name": "Botas Antitrampas",
+      "description": "Mitiga daños ambientales y trampas de bioma (+6 Def).",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 3,
+      "cost": 2,
+      "required": "def_1",
+      "required_level": 3,
+      "effect_type": "defense_flat",
+      "effect_value": 6.0,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "def_5",
+      "name": "Invulnerabilidad Prolongada",
+      "description": "+0.30s extra de invulnerabilidad al recibir golpe.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 4,
+      "cost": 2,
+      "required": "def_3",
+      "required_level": 5,
+      "effect_type": "invuln_add",
+      "effect_value": 0.3,
+      "synergy_styles": [
+        "duelist"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "def_6",
+      "name": "Acero Consagrado",
+      "description": "+14 de Defensa base adicional.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 4,
+      "cost": 2,
+      "required": "def_2",
+      "required_level": 5,
+      "effect_type": "defense_flat",
+      "effect_value": 14.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "def_7",
+      "name": "Guardia de Hierro",
+      "description": "Reduce en un 10% el daño de Jefes e impactos pesados.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 5,
+      "cost": 3,
+      "required": "def_6",
+      "required_level": 7,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.1,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "def_8",
+      "name": "Égida Crítica",
+      "description": "+0.25s extra de invulnerabilidad al esquivar.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 5,
+      "cost": 3,
+      "required": "def_5",
+      "required_level": 8,
+      "effect_type": "invuln_add",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "def_9",
+      "name": "Coraza Impenetrable",
+      "description": "+18 de Defensa permanente.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 5,
+      "cost": 3,
+      "required": "def_7",
+      "required_level": 9,
+      "effect_type": "defense_flat",
+      "effect_value": 18.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "def_10",
+      "name": "Bastión Clínico",
+      "description": "+35 a la Salud Máxima para resistir asedios.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 6,
+      "cost": 3,
+      "required": "def_4",
+      "required_level": 10,
+      "effect_type": "max_hp_flat",
+      "effect_value": 35.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "def_11",
+      "name": "Blindaje del Bucle",
+      "description": "Reduce 12% el daño recibido total.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 6,
+      "cost": 4,
+      "required": "def_9",
+      "required_level": 12,
+      "effect_type": "damage_reduction_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "threshold_guardian",
+        "tactical_sentinel"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "def_12",
+      "name": "Coloso Eterno",
+      "description": "+25 de Defensa y +10% mitigación final.",
+      "branch": "DEFENSE",
+      "branch_label": "Defensa y Blindaje",
+      "tier": 6,
+      "cost": 4,
+      "required": "def_11",
+      "required_level": 15,
+      "effect_type": "defense_flat",
+      "effect_value": 25.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "unarmed_1",
+      "name": "Puños Endurecidos",
+      "description": "+18% de daño al combatir sin armas.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "unarmed_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "unarmed_2",
+      "name": "Combo Encadenado",
+      "description": "+12% velocidad de ataque cuerpo a cuerpo.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 2,
+      "cost": 1,
+      "required": "unarmed_1",
+      "required_level": 2,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "void_monk",
+        "duelist"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "unarmed_3",
+      "name": "Palma Aturdidora",
+      "description": "+0.45s aturdimiento y +12% daño desarmado.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 3,
+      "cost": 2,
+      "required": "unarmed_2",
+      "required_level": 3,
+      "effect_type": "stun_add",
+      "effect_value": 0.45,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "unarmed_4",
+      "name": "Patada Giratoria",
+      "description": "+22% daño con patadas y golpes sin armas.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 3,
+      "cost": 2,
+      "required": "unarmed_1",
+      "required_level": 3,
+      "effect_type": "unarmed_dmg_pct",
+      "effect_value": 0.22,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "unarmed_5",
+      "name": "Absorción de Chi",
+      "description": "+3 puntos de robo de vida en ataques cuerpo a cuerpo.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 4,
+      "cost": 2,
+      "required": "unarmed_3",
+      "required_level": 5,
+      "effect_type": "lifesteal_add",
+      "effect_value": 3.0,
+      "synergy_styles": [
+        "void_monk",
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "unarmed_6",
+      "name": "Golpe Preciso Marcial",
+      "description": "+10% de probabilidad crítica al atacar de cerca.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 4,
+      "cost": 2,
+      "required": "unarmed_4",
+      "required_level": 5,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.1,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "unarmed_7",
+      "name": "Cadencia del Vacío",
+      "description": "+15% velocidad de combos adicional.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 5,
+      "cost": 3,
+      "required": "unarmed_2",
+      "required_level": 7,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "void_monk",
+        "blade_dancer"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "unarmed_8",
+      "name": "Puño Rompeguardias",
+      "description": "+28% de daño adicional sin armas.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 5,
+      "cost": 3,
+      "required": "unarmed_6",
+      "required_level": 8,
+      "effect_type": "unarmed_dmg_pct",
+      "effect_value": 0.28,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "unarmed_9",
+      "name": "Respiración Serena",
+      "description": "Reduce un 14% la recarga de Esquiva [Shift].",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 5,
+      "cost": 3,
+      "required": "unarmed_5",
+      "required_level": 9,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.14,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "unarmed_10",
+      "name": "Impacto Crítico Interno",
+      "description": "+30% de daño en impactos críticos cuerpo a cuerpo.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 6,
+      "cost": 3,
+      "required": "unarmed_8",
+      "required_level": 11,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.3,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "unarmed_11",
+      "name": "Maestría de Cinco Dedos",
+      "description": "+35% daño desarmado acumulativo.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 6,
+      "cost": 4,
+      "required": "unarmed_10",
+      "required_level": 13,
+      "effect_type": "unarmed_dmg_pct",
+      "effect_value": 0.35,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "unarmed_12",
+      "name": "Gran Maestro del Vacío",
+      "description": "+5 robo de vida y +20% daño a Jefes.",
+      "branch": "UNARMED",
+      "branch_label": "Artes Marciales",
+      "tier": 6,
+      "cost": 4,
+      "required": "unarmed_11",
+      "required_level": 15,
+      "effect_type": "lifesteal_add",
+      "effect_value": 5.0,
+      "synergy_styles": [
+        "void_monk"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "wpn_1",
+      "name": "Empuñadura Firme",
+      "description": "+8 de Daño adicional al portar arma.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "damage_flat",
+      "effect_value": 8.0,
+      "synergy_styles": [
+        "duelist",
+        "blade_dancer"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "wpn_2",
+      "name": "Filo Afilado",
+      "description": "+12% daño en golpes ligeros y pesados armados.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 2,
+      "cost": 1,
+      "required": "wpn_1",
+      "required_level": 2,
+      "effect_type": "heavy_dmg_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "duelist"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "wpn_3",
+      "name": "Esgrima Ágil",
+      "description": "+12% velocidad de combo con armas.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 3,
+      "cost": 2,
+      "required": "wpn_2",
+      "required_level": 3,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "duelist",
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "wpn_4",
+      "name": "Tajo Preciso",
+      "description": "+9% probabilidad crítica con cualquier arma.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 3,
+      "cost": 2,
+      "required": "wpn_1",
+      "required_level": 3,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.09,
+      "synergy_styles": [
+        "blade_dancer"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "wpn_5",
+      "name": "Corte Sangrante",
+      "description": "+25% multiplicador de daño crítico.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 4,
+      "cost": 2,
+      "required": "wpn_4",
+      "required_level": 5,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "crimson_berserker",
+        "blade_dancer"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "wpn_6",
+      "name": "Acero Imparable",
+      "description": "+14 de Daño base para todas las armas.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 4,
+      "cost": 2,
+      "required": "wpn_3",
+      "required_level": 6,
+      "effect_type": "damage_flat",
+      "effect_value": 14.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "wpn_7",
+      "name": "Guadaña y Mandoble",
+      "description": "+20% daño con ataques pesados [V].",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 5,
+      "cost": 3,
+      "required": "wpn_6",
+      "required_level": 7,
+      "effect_type": "heavy_dmg_pct",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "crimson_berserker",
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "wpn_8",
+      "name": "Contraataque Ligero",
+      "description": "Reduce 12% recarga de esquiva y acelera combos.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 5,
+      "cost": 3,
+      "required": "wpn_3",
+      "required_level": 8,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "duelist"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "wpn_9",
+      "name": "Perfectionismo de Hoja",
+      "description": "+10% probabilidad crítica adicional.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 5,
+      "cost": 3,
+      "required": "wpn_5",
+      "required_level": 9,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.1,
+      "synergy_styles": [
+        "duelist",
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "wpn_10",
+      "name": "Ejecución Armada",
+      "description": "+20% daño contra enemigos heridos (<35% HP).",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 6,
+      "cost": 3,
+      "required": "wpn_7",
+      "required_level": 11,
+      "effect_type": "execute_bonus_pct",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "wpn_11",
+      "name": "Sinfonía de Acero",
+      "description": "+18% velocidad de combos adicional.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 6,
+      "cost": 4,
+      "required": "wpn_8",
+      "required_level": 13,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "wpn_12",
+      "name": "Leyenda de Armas",
+      "description": "+22 de Daño y +30% daño crítico.",
+      "branch": "WEAPONS",
+      "branch_label": "Maestría de Armas",
+      "tier": 6,
+      "cost": 4,
+      "required": "wpn_10",
+      "required_level": 15,
+      "effect_type": "damage_flat",
+      "effect_value": 22.0,
+      "synergy_styles": [
+        "duelist",
+        "abyss_watcher"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "rng_1",
+      "name": "Puntería Calibrada",
+      "description": "+15% de daño en proyectiles y disparos.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "ranged_dmg_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "shadow_hunter",
+        "tactical_sentinel"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "rng_2",
+      "name": "Mira Certera",
+      "description": "+8% probabilidad crítica en ataques.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 2,
+      "cost": 1,
+      "required": "rng_1",
+      "required_level": 2,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.08,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "rng_3",
+      "name": "Munición Perforante",
+      "description": "+18% daño adicional con proyectiles.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 3,
+      "cost": 2,
+      "required": "rng_2",
+      "required_level": 3,
+      "effect_type": "ranged_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "shadow_hunter",
+        "tactical_sentinel"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "rng_4",
+      "name": "Recarga Veloz",
+      "description": "+12% velocidad de disparo y ataques.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 3,
+      "cost": 2,
+      "required": "rng_1",
+      "required_level": 3,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "rng_5",
+      "name": "Impacto Supresor",
+      "description": "+0.35s de aturdimiento en impactos.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 4,
+      "cost": 2,
+      "required": "rng_4",
+      "required_level": 5,
+      "effect_type": "stun_add",
+      "effect_value": 0.35,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "rng_6",
+      "name": "Balística Letal",
+      "description": "+28% daño en impactos críticos.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 4,
+      "cost": 2,
+      "required": "rng_3",
+      "required_level": 6,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.28,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "rng_7",
+      "name": "Ráfaga Táctica",
+      "description": "+20% daño de proyectiles en combate.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 5,
+      "cost": 3,
+      "required": "rng_5",
+      "required_level": 7,
+      "effect_type": "ranged_dmg_pct",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "rng_8",
+      "name": "Paso de Francotirador",
+      "description": "+22 de velocidad para mantener distancia.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 5,
+      "cost": 3,
+      "required": "rng_2",
+      "required_level": 8,
+      "effect_type": "speed_flat",
+      "effect_value": 22.0,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "rng_9",
+      "name": "Disparo a Bocajarro",
+      "description": "+12% crítico adicional contra blancos cercanos.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 5,
+      "cost": 3,
+      "required": "rng_6",
+      "required_level": 9,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "rng_10",
+      "name": "Cazador de Élite",
+      "description": "+18% daño a distancia contra Jefes.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 6,
+      "cost": 3,
+      "required": "rng_7",
+      "required_level": 11,
+      "effect_type": "boss_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "abyss_watcher",
+        "shadow_hunter"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "rng_11",
+      "name": "Salva Orbital",
+      "description": "+25% daño en disparos y proyectiles especiales.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 6,
+      "cost": 4,
+      "required": "rng_9",
+      "required_level": 13,
+      "effect_type": "ranged_dmg_pct",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "shadow_hunter"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "rng_12",
+      "name": "Ojo de la Tormenta",
+      "description": "+40% daño crítico y +15% cadencia.",
+      "branch": "RANGED",
+      "branch_label": "Combate a Distancia",
+      "tier": 6,
+      "cost": 4,
+      "required": "rng_11",
+      "required_level": 15,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.4,
+      "synergy_styles": [
+        "shadow_hunter",
+        "tactical_sentinel"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "eng_1",
+      "name": "Canalización del Bucle",
+      "description": "+18% de daño en Habilidad Especial [X].",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "special_dmg_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "eng_2",
+      "name": "Flujo Acelerado",
+      "description": "Reduce 12% el enfriamiento de Habilidad Especial [X].",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 2,
+      "cost": 1,
+      "required": "eng_1",
+      "required_level": 2,
+      "effect_type": "special_cd_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "eng_3",
+      "name": "Sobrecarga Arcana",
+      "description": "+24% daño especial adicional.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 3,
+      "cost": 2,
+      "required": "eng_2",
+      "required_level": 3,
+      "effect_type": "special_dmg_pct",
+      "effect_value": 0.24,
+      "synergy_styles": [
+        "runic_arcanist",
+        "abyss_watcher"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "eng_4",
+      "name": "Eco de Energía",
+      "description": "Al derrotar enemigos curas +6 HP.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 3,
+      "cost": 2,
+      "required": "eng_1",
+      "required_level": 4,
+      "effect_type": "kill_heal_hp",
+      "effect_value": 6.0,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "eng_5",
+      "name": "Pulso Disipador",
+      "description": "+0.40s de aturdimiento en técnicas y golpes.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 4,
+      "cost": 2,
+      "required": "eng_3",
+      "required_level": 5,
+      "effect_type": "stun_add",
+      "effect_value": 0.4,
+      "synergy_styles": [
+        "runic_arcanist",
+        "tactical_sentinel"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "eng_6",
+      "name": "Reserva Inagotable",
+      "description": "Reduce otro 15% el tiempo de recarga especial.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 4,
+      "cost": 2,
+      "required": "eng_2",
+      "required_level": 6,
+      "effect_type": "special_cd_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "eng_7",
+      "name": "Sifón Rúnico",
+      "description": "+3 robo de vida por impacto cuerpo a cuerpo.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 5,
+      "cost": 3,
+      "required": "eng_4",
+      "required_level": 7,
+      "effect_type": "lifesteal_add",
+      "effect_value": 3.0,
+      "synergy_styles": [
+        "crimson_berserker",
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "eng_8",
+      "name": "Explosión del Umbral",
+      "description": "+30% daño en Habilidades Especiales.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 5,
+      "cost": 3,
+      "required": "eng_5",
+      "required_level": 8,
+      "effect_type": "special_dmg_pct",
+      "effect_value": 0.3,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "eng_9",
+      "name": "Despliegue Etéreo",
+      "description": "Reduce 12% enfriamiento de esquiva [Shift].",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 5,
+      "cost": 3,
+      "required": "eng_6",
+      "required_level": 9,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.12,
+      "synergy_styles": [
+        "wandering_explorer",
+        "runic_arcanist"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "eng_10",
+      "name": "Singularidad Crítica",
+      "description": "+10% probabilidad de crítico en todas tus técnicas.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 6,
+      "cost": 3,
+      "required": "eng_8",
+      "required_level": 11,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.1,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "eng_11",
+      "name": "Maestría Rúnica",
+      "description": "-15% recarga especial adicional.",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 6,
+      "cost": 4,
+      "required": "eng_9",
+      "required_level": 13,
+      "effect_type": "special_cd_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "eng_12",
+      "name": "Cénit del Umbral",
+      "description": "+45% daño en Habilidad Especial [X].",
+      "branch": "ENERGY",
+      "branch_label": "Energía y Técnicas",
+      "tier": 6,
+      "cost": 4,
+      "required": "eng_11",
+      "required_level": 15,
+      "effect_type": "special_dmg_pct",
+      "effect_value": 0.45,
+      "synergy_styles": [
+        "runic_arcanist",
+        "abyss_watcher"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "sup_1",
+      "name": "Sinergia Táctica",
+      "description": "+20 puntos de Defensa base permanente.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 1,
+      "cost": 1,
+      "required": "",
+      "required_level": 1,
+      "effect_type": "defense_flat",
+      "effect_value": 20.0,
+      "synergy_styles": [
+        "tactical_sentinel",
+        "threshold_guardian"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "sup_2",
+      "name": "Boticario Experto",
+      "description": "Los consumibles restauran +25% más de Salud.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 2,
+      "cost": 1,
+      "required": "sup_1",
+      "required_level": 2,
+      "effect_type": "heal_mult_pct",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "sup_3",
+      "name": "Vínculo Inquebrantable",
+      "description": "+15% de daño si los aliados siguen vivos.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 3,
+      "cost": 2,
+      "required": "sup_2",
+      "required_level": 3,
+      "effect_type": "ally_bond_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "duelist"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "sup_4",
+      "name": "Voluntad de Hierro",
+      "description": "Reduce un 25% el daño infligido por Jefes.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 4,
+      "cost": 2,
+      "required": "sup_3",
+      "required_level": 5,
+      "effect_type": "boss_mitigation_flag",
+      "effect_value": 1.0,
+      "synergy_styles": [
+        "abyss_watcher",
+        "threshold_guardian"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "sup_5",
+      "name": "Sabiduría de Expedición",
+      "description": "+18% experiencia ganada en niveles y misiones.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 2,
+      "cost": 1,
+      "required": "sup_1",
+      "required_level": 2,
+      "effect_type": "exp_mult_add",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "wandering_explorer"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "sup_6",
+      "name": "Reserva Médica",
+      "description": "Los consumibles restauran otro +20% adicional.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 3,
+      "cost": 2,
+      "required": "sup_2",
+      "required_level": 4,
+      "effect_type": "heal_mult_pct",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "sup_7",
+      "name": "Erudición del Bucle",
+      "description": "+22% experiencia ganada permanentemente.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 4,
+      "cost": 2,
+      "required": "sup_5",
+      "required_level": 6,
+      "effect_type": "exp_mult_add",
+      "effect_value": 0.22,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "sup_8",
+      "name": "Botín de Batalla",
+      "description": "Cura +10 HP al derrotar enemigos.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 4,
+      "cost": 2,
+      "required": "sup_6",
+      "required_level": 6,
+      "effect_type": "kill_heal_hp",
+      "effect_value": 10.0,
+      "synergy_styles": [
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "sup_9",
+      "name": "Táctica de Escuadrón",
+      "description": "+12 Daño base para aprovechar reliquias.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 5,
+      "cost": 3,
+      "required": "sup_3",
+      "required_level": 8,
+      "effect_type": "damage_flat",
+      "effect_value": 12.0,
+      "synergy_styles": [
+        "tactical_sentinel"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "sup_10",
+      "name": "Preparación Metódica",
+      "description": "+14 Defensa adicional en fases de jefes.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 5,
+      "cost": 3,
+      "required": "sup_4",
+      "required_level": 9,
+      "effect_type": "defense_flat",
+      "effect_value": 14.0,
+      "synergy_styles": [
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "sup_11",
+      "name": "Conocimiento Ancestral",
+      "description": "+25% experiencia extra en toda la campaña.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 6,
+      "cost": 4,
+      "required": "sup_7",
+      "required_level": 11,
+      "effect_type": "exp_mult_add",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "runic_arcanist",
+        "wandering_explorer"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "sup_12",
+      "name": "Guía de los Supervivientes",
+      "description": "+20 Defensa y +12 HP por baja.",
+      "branch": "SUPPORT",
+      "branch_label": "Apoyo y Táctica",
+      "tier": 6,
+      "cost": 4,
+      "required": "sup_10",
+      "required_level": 14,
+      "effect_type": "defense_flat",
+      "effect_value": 20.0,
+      "synergy_styles": [
+        "threshold_guardian"
+      ],
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "thr_1",
+      "name": "Despertar del Umbral",
+      "description": "+10 Daño base y +15 Salud Máxima.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 1,
+      "cost": 2,
+      "required": "",
+      "required_level": 3,
+      "effect_type": "damage_flat",
+      "effect_value": 10.0,
+      "synergy_styles": [
+        "abyss_watcher",
+        "duelist"
+      ],
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "thr_2",
+      "name": "Visión Cronal",
+      "description": "+8% de probabilidad crítica universal.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 2,
+      "cost": 2,
+      "required": "thr_1",
+      "required_level": 5,
+      "effect_type": "crit_chance_add",
+      "effect_value": 0.08,
+      "synergy_styles": [
+        "shadow_hunter",
+        "blade_dancer"
+      ],
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "thr_3",
+      "name": "Pulso Gravitatorio",
+      "description": "+15% de daño contra Jefes del Bucle.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 3,
+      "cost": 2,
+      "required": "thr_1",
+      "required_level": 6,
+      "effect_type": "boss_dmg_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "abyss_watcher"
+      ],
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "thr_4",
+      "name": "Armonía de Estilo",
+      "description": "Potencia tu Estilo de Combate activo (+14 Daño).",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 3,
+      "cost": 2,
+      "required": "thr_2",
+      "required_level": 7,
+      "effect_type": "damage_flat",
+      "effect_value": 14.0,
+      "synergy_styles": [
+        "duelist",
+        "void_monk",
+        "crimson_berserker"
+      ],
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "thr_5",
+      "name": "Velo Temporal",
+      "description": "-15% recarga de esquiva y +0.20s invulnerabilidad.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 4,
+      "cost": 3,
+      "required": "thr_4",
+      "required_level": 9,
+      "effect_type": "dodge_cd_pct",
+      "effect_value": 0.15,
+      "synergy_styles": [
+        "wandering_explorer",
+        "blade_dancer"
+      ],
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "thr_6",
+      "name": "Sentencia del Eclipse",
+      "description": "+20% daño contra enemigos bajo el 35% de salud.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 4,
+      "cost": 3,
+      "required": "thr_3",
+      "required_level": 10,
+      "effect_type": "execute_bonus_pct",
+      "effect_value": 0.2,
+      "synergy_styles": [
+        "abyss_watcher"
+      ],
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "thr_7",
+      "name": "Eco de Fase",
+      "description": "+25% daño en Habilidades Especiales.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 5,
+      "cost": 3,
+      "required": "thr_5",
+      "required_level": 11,
+      "effect_type": "special_dmg_pct",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "runic_arcanist"
+      ],
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "thr_8",
+      "name": "Sangre Cósmica",
+      "description": "+4 puntos de robo de vida y +25 Salud.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 5,
+      "cost": 3,
+      "required": "thr_6",
+      "required_level": 12,
+      "effect_type": "lifesteal_add",
+      "effect_value": 4.0,
+      "synergy_styles": [
+        "crimson_berserker"
+      ],
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "thr_9",
+      "name": "Fractura Crítica",
+      "description": "+35% multiplicador de daño crítico.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 5,
+      "cost": 4,
+      "required": "thr_2",
+      "required_level": 13,
+      "effect_type": "crit_damage_add",
+      "effect_value": 0.35,
+      "synergy_styles": [
+        "duelist",
+        "shadow_hunter"
+      ],
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "thr_10",
+      "name": "Verdugo de Vane",
+      "description": "+25% daño adicional contra Jefes Principales y Secretos.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 6,
+      "cost": 4,
+      "required": "thr_8",
+      "required_level": 15,
+      "effect_type": "boss_dmg_pct",
+      "effect_value": 0.25,
+      "synergy_styles": [
+        "abyss_watcher"
+      ],
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "thr_11",
+      "name": "Trascendencia del Bucle",
+      "description": "-15% daño recibido y +18% velocidad de combo.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 6,
+      "cost": 4,
+      "required": "thr_7",
+      "required_level": 17,
+      "effect_type": "combo_speed_pct",
+      "effect_value": 0.18,
+      "synergy_styles": [
+        "void_monk",
+        "blade_dancer"
+      ],
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "thr_12",
+      "name": "Señor del Último Umbral",
+      "description": "+30 Daño base, +12% crítico y maestría suprema.",
+      "branch": "THRESHOLD",
+      "branch_label": "Dominio del Umbral",
+      "tier": 6,
+      "cost": 4,
+      "required": "thr_10",
+      "required_level": 20,
+      "effect_type": "damage_flat",
+      "effect_value": 30.0,
+      "synergy_styles": [
+        "duelist",
+        "threshold_guardian",
+        "crimson_berserker",
+        "shadow_hunter",
+        "runic_arcanist",
+        "wandering_explorer",
+        "void_monk",
+        "tactical_sentinel",
+        "blade_dancer",
+        "abyss_watcher"
+      ],
+      "col": 1,
+      "row": 5
+    }
+  ]
+}

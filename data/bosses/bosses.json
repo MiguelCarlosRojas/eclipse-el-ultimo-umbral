@@ -1,0 +1,229 @@
+{
+  "bosses": [
+    {
+      "id": "boss_1",
+      "name": "Guardián del Bosque",
+      "title": "El Protector Ancestral",
+      "map_id": "map_1",
+      "max_health": 500,
+      "reward_item_id": "weapon_oak_bow",
+      "reward_exp": 600,
+      "sprite": "res://assets/images/bosses/boss_1.png",
+      "patterns": [
+        "Golpe de Raíz Sísmica",
+        "Lluvia de Espinas Filosas",
+        "Embestida Furia Botánica"
+      ]
+    },
+    {
+      "id": "boss_2",
+      "name": "Leviatán de las Profundidades",
+      "title": "El Devorador Sumergido",
+      "map_id": "map_2",
+      "max_health": 800,
+      "reward_item_id": "weapon_tidal_blade",
+      "reward_exp": 900,
+      "sprite": "res://assets/images/bosses/boss_2.png",
+      "patterns": [
+        "Chorro de Presión Hidráulica",
+        "Oleada Abisal Inundante",
+        "Torbellino Devorador"
+      ]
+    },
+    {
+      "id": "boss_3",
+      "name": "El Minero Colosal",
+      "title": "Autómata del Pozo Olvidado",
+      "map_id": "map_3",
+      "max_health": 1200,
+      "reward_item_id": "armor_heavy_plate",
+      "reward_exp": 1300,
+      "sprite": "res://assets/images/bosses/boss_3.png",
+      "patterns": [
+        "Martillazo de Rieles",
+        "Derrumbe de Estalactitas",
+        "Giro de Barrena Blindada"
+      ]
+    },
+    {
+      "id": "boss_4",
+      "name": "El Doctor Sin Rostro",
+      "title": "Cirujano de San Vesper",
+      "map_id": "map_4",
+      "max_health": 1600,
+      "reward_item_id": "relic_phantom_scalpel",
+      "reward_exp": 1800,
+      "sprite": "res://assets/images/bosses/boss_4.png",
+      "patterns": [
+        "Bisturí Espectral Telepático",
+        "Gas Somnífero Asfixiante",
+        "Alucinación de Pánico Total"
+      ]
+    },
+    {
+      "id": "boss_5",
+      "name": "El Titán Mecánico",
+      "title": "Núcleo de Asedio Carmesí",
+      "map_id": "map_5",
+      "max_health": 2100,
+      "reward_item_id": "weapon_plasma_rifle",
+      "reward_exp": 2400,
+      "sprite": "res://assets/images/bosses/boss_5.png",
+      "patterns": [
+        "Barrera Láser Rotatoria",
+        "Misiles de Fragmentación",
+        "Sobrecarga de Reactor Térmico"
+      ]
+    },
+    {
+      "id": "boss_6",
+      "name": "La Bestia Sepultada",
+      "title": "Pesadilla de la Cripta",
+      "map_id": "map_6",
+      "max_health": 2600,
+      "reward_item_id": "armor_shadow_cloak",
+      "reward_exp": 3000,
+      "sprite": "res://assets/images/bosses/boss_6.png",
+      "patterns": [
+        "Zarpazo de Niebla Tóxica",
+        "Invocación de Espectros",
+        "Rugido Anulador de Sentidos"
+      ]
+    },
+    {
+      "id": "boss_7",
+      "name": "El Caballero de las Cadenas",
+      "title": "Inquisidor del Juramento",
+      "map_id": "map_7",
+      "max_health": 3200,
+      "reward_item_id": "weapon_oath_halberd",
+      "reward_exp": 3800,
+      "sprite": "res://assets/images/bosses/boss_7.png",
+      "patterns": [
+        "Azote de Cadenas Sagradas",
+        "Sentencia de Cuchillas",
+        "Jaula de Acero Inquebrantable"
+      ]
+    },
+    {
+      "id": "boss_8",
+      "name": "El Rey de Hielo",
+      "title": "Soberano de la Fortaleza",
+      "map_id": "map_8",
+      "max_health": 4000,
+      "reward_item_id": "relic_frost_core",
+      "reward_exp": 4800,
+      "sprite": "res://assets/images/bosses/boss_8.png",
+      "patterns": [
+        "Lanzas Glaciares Perforantes",
+        "Ventisca Parizante",
+        "Armadura Cero Absoluto"
+      ]
+    },
+    {
+      "id": "boss_9",
+      "name": "El General de los Caídos",
+      "title": "Comandante de las Sombras",
+      "map_id": "map_9",
+      "max_health": 5000,
+      "reward_item_id": "armor_warlord_aegis",
+      "reward_exp": 6000,
+      "sprite": "res://assets/images/bosses/boss_9.png",
+      "patterns": [
+        "Tajo Cruzado Devastador",
+        "Llamado del Ejército Caído",
+        "Bombardeo Balístico de Odio"
+      ]
+    },
+    {
+      "id": "boss_10",
+      "name": "Vane, El Señor del Bucle",
+      "title": "El Antagonista Principal",
+      "map_id": "map_10",
+      "max_health": 7500,
+      "reward_item_id": "weapon_chronos_edge",
+      "reward_exp": 10000,
+      "sprite": "res://assets/images/bosses/boss_10.png",
+      "patterns": [
+        "Reversión Temporal Cinética",
+        "Distorsión de Realidad",
+        "Colapso del Bucle Universal"
+      ]
+    },
+    {
+      "id": "secret_boss_1",
+      "name": "El Custodio de Cintas",
+      "title": "Guardián de los Archivos",
+      "map_id": "secret_1",
+      "max_health": 3500,
+      "reward_item_id": "doc_secret_dossier",
+      "reward_exp": 4000,
+      "sprite": "res://assets/images/bosses/secret_boss_1.png",
+      "patterns": [
+        "Ondas de Frecuencia Sónica",
+        "Borrado de Memoria",
+        "Descarga Magnetofónica"
+      ]
+    },
+    {
+      "id": "secret_boss_2",
+      "name": "El Especimen Cero",
+      "title": "El Primer Sujeto de Prueba",
+      "map_id": "secret_2",
+      "max_health": 4500,
+      "reward_item_id": "relic_mutant_gene",
+      "reward_exp": 5500,
+      "sprite": "res://assets/images/bosses/secret_boss_2.png",
+      "patterns": [
+        "Garras Deformes de Rápido Alcance",
+        "Regeneración Acelerada",
+        "Furia Biológica"
+      ]
+    },
+    {
+      "id": "secret_boss_3",
+      "name": "El Conductor Espectral",
+      "title": "Fantasma del Riel Infinito",
+      "map_id": "secret_3",
+      "max_health": 5500,
+      "reward_item_id": "item_chrono_watch",
+      "reward_exp": 7000,
+      "sprite": "res://assets/images/bosses/secret_boss_3.png",
+      "patterns": [
+        "Frenada de Emergencia Sísmica",
+        "Vapor Ardiente a Presión",
+        "Embestida Fantasma"
+      ]
+    },
+    {
+      "id": "secret_boss_4",
+      "name": "La Sombra del Pasado",
+      "title": "Reflejo del Protagonista Caído",
+      "map_id": "secret_4",
+      "max_health": 6500,
+      "reward_item_id": "relic_family_locket",
+      "reward_exp": 8500,
+      "sprite": "res://assets/images/bosses/secret_boss_4.png",
+      "patterns": [
+        "Réplica de Habilidades del Jugador",
+        "Espejismo Ilusorio",
+        "Golpe Espejo Fatal"
+      ]
+    },
+    {
+      "id": "secret_boss_5",
+      "name": "El Hacedor del Bucle",
+      "title": "Forma Cósmica Real del Villano",
+      "map_id": "secret_5",
+      "max_health": 9999,
+      "reward_item_id": "relic_loop_breaker",
+      "reward_exp": 15000,
+      "sprite": "res://assets/images/bosses/secret_boss_5.png",
+      "patterns": [
+        "Destrucción de Línea Temporal",
+        "Paradoja Existencial",
+        "Aniquilación Singular"
+      ]
+    }
+  ]
+}

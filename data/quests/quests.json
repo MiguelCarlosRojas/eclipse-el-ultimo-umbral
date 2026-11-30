@@ -1,0 +1,39 @@
+{
+  "quests": [
+    {
+      "id": "q_prologue_forest",
+      "title": "Los Primeros Ecos",
+      "description": "Recoge equipamiento inicial y derrota al Guardián del Bosque en el Mapa 1.",
+      "map_id": "map_1",
+      "required_boss": "boss_1"
+    },
+    {
+      "id": "q_san_vesper_truth",
+      "title": "Susurros de San Vesper",
+      "description": "Investiga las notas médicas ocultas y activa la terminal del Hospital.",
+      "map_id": "map_4",
+      "required_boss": "boss_4"
+    },
+    {
+      "id": "q_rescue_carmen",
+      "title": "El Rescate de Doña Carmen",
+      "description": "Atraviesa el Reino de los Ausentes, toma la decisión en las celdas y salva a tu madre.",
+      "map_id": "map_9",
+      "required_boss": "boss_9"
+    },
+    {
+      "id": "q_break_the_loop",
+      "title": "Romper el Bucle de Vane",
+      "description": "Conquista la Ciudadela del Villano, rescata a Elena y decide el destino del ciclo.",
+      "map_id": "map_10",
+      "required_boss": "boss_10"
+    },
+    {
+      "id": "q_true_ending_chamber",
+      "title": "La Verdad del Nexo",
+      "description": "Desbloquea los 5 mapas secretos y vence al Hacedor del Bucle en su Forma Real.",
+      "map_id": "secret_5",
+      "required_boss": "secret_boss_5"
+    }
+  ]
+}

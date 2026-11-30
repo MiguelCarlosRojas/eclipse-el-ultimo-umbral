@@ -1,0 +1,32 @@
+{
+  "endings": [
+    {
+      "id": "GOOD_ENDING",
+      "title": "Unidos hasta el Final",
+      "category": "Final Bueno",
+      "cutscene_id": "ending_good",
+      "description": "Salvaste a Elena, a Doña Carmen y a todo tu equipo. Juntos derrotaron a Vane y regresan en paz."
+    },
+    {
+      "id": "TRAGIC_ENDING",
+      "title": "El Último Sacrificio",
+      "category": "Final Trágico",
+      "cutscene_id": "ending_tragic",
+      "description": "Vane hiere mortalmente al protagonista y a Elena. El equipo venga su muerte; Doña Carmen visita sus tumbas en silencio."
+    },
+    {
+      "id": "PERFECT_ENDING",
+      "title": "El Futuro Perfecto",
+      "category": "Final Perfecto (100%)",
+      "cutscene_id": "ending_perfect",
+      "description": "100% de los 200 niveles, mapas secretos, logros, habilidades, jefes y familia a salvo. Gran boda y epílogo familiar."
+    },
+    {
+      "id": "LOOP_ENDING",
+      "title": "El Bucle Infinito",
+      "category": "Final Oscuro",
+      "cutscene_id": "ending_loop",
+      "description": "El equipo y los seres amados perecen. Vane contempla su sala de trofeos y el ciclo cósmico vuelve a comenzar."
+    }
+  ]
+}

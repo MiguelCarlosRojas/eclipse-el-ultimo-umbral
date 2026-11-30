@@ -1,0 +1,184 @@
+{
+  "cutscenes": {
+    "intro": {
+      "id": "intro",
+      "title": "Prólogo: El Rapto en las Sombras",
+      "background": "res://assets/images/backgrounds/bg_map_6.png",
+      "music": "res://assets/audio/music/cinematic_main_theme.wav",
+      "lines": [
+        {
+          "speaker": "Protagonista",
+          "text": "Nuestra casa... destruida. Se las han llevado a las dos. A Elena, mi amor... y a Doña Carmen, mi madre.",
+          "emotion": "SAD"
+        },
+        {
+          "speaker": "Protagonista",
+          "text": "El símbolo que dejaron en la pared pertenece a Vane. Cree que romperá mi espíritu.",
+          "emotion": "DETERMINED"
+        },
+        {
+          "speaker": "Protagonista",
+          "text": "No iré solo. Reuniré a Marcus, Sora, Valeria y Dante. Juntos romperemos este bucle maldito.",
+          "emotion": "DETERMINED"
+        }
+      ]
+    },
+    "ending_good": {
+      "id": "ending_good",
+      "title": "Final 1: Unidos hasta el Final",
+      "background": "res://assets/images/backgrounds/bg_map_1.png",
+      "music": "res://assets/audio/music/ending_theme.wav",
+      "lines": [
+        {
+          "speaker": "Vane",
+          "text": "¡No... este ciclo debía durar por siempre...! ¿Cómo pudieron resistir...?",
+          "emotion": "HORROR"
+        },
+        {
+          "speaker": "Protagonista",
+          "text": "Porque nunca estuvimos solos. Nuestra fuerza nace del amor que nos une.",
+          "emotion": "DETERMINED"
+        },
+        {
+          "speaker": "Elena",
+          "text": "¡Mi amor! ¡Sabía que vendrías por mí!",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Doña Carmen",
+          "text": "Hijo mío... qué orgullo ver en quién te has convertido.",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Marcus",
+          "text": "Misión cumplida, equipo. Todos con vida, nadie se quedó atrás.",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Con la Ciudadela liberada, la familia y el escuadrón contemplan un nuevo amanecer sin sombras.",
+          "emotion": "JOY"
+        }
+      ]
+    },
+    "ending_tragic": {
+      "id": "ending_tragic",
+      "title": "Final 2: El Último Sacrificio",
+      "background": "res://assets/images/backgrounds/bg_map_9.png",
+      "music": "res://assets/audio/music/horror_theme.wav",
+      "lines": [
+        {
+          "speaker": "Vane",
+          "text": "Si yo no tengo la victoria... ¡ninguno de ustedes la tendrá!",
+          "emotion": "HORROR"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Cuando estaban a punto de escapar, Vane apuñala mortalmente al Protagonista y a Elena.",
+          "emotion": "SAD"
+        },
+        {
+          "speaker": "Protagonista",
+          "text": "«Discúlpame, no pude salvarte, amor.»",
+          "emotion": "SAD"
+        },
+        {
+          "speaker": "Elena",
+          "text": "«Siempre... juntos... hasta el final...»",
+          "emotion": "SAD"
+        },
+        {
+          "speaker": "Marcus",
+          "text": "¡¡NOOO!! ¡¡PAGARÁS POR ESTO, MONSTRUO!!",
+          "emotion": "DETERMINED"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "El equipo desata su furia coordinada y destruye a Vane para siempre, vengando a los caídos.",
+          "emotion": "DETERMINED"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Poscréditos: En silencio bajo la lluvia, Doña Carmen deposita flores ante las tumbas juntas de su hijo y de Elena.",
+          "emotion": "SAD"
+        }
+      ]
+    },
+    "ending_perfect": {
+      "id": "ending_perfect",
+      "title": "Final 3: El Futuro Perfecto",
+      "background": "res://assets/images/backgrounds/bg_map_1.png",
+      "music": "res://assets/audio/music/ending_theme.wav",
+      "lines": [
+        {
+          "speaker": "Narrador",
+          "text": "La Ciudadela y la Cámara del Bucle han sido purificadas. Todos los secretos, logros y 225 niveles han sido conquistados.",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Sacerdote",
+          "text": "¿Aceptas a Elena como tu legítima esposa, en la aventura y en la paz, para toda la vida?",
+          "emotion": "NEUTRAL"
+        },
+        {
+          "speaker": "Protagonista",
+          "text": "Sí, con toda mi alma.",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Sí, acepto, mi héroe eterno.",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Doña Carmen",
+          "text": "¡Que vivan los novios! ¡Qué día tan bendecido para nuestra familia!",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Marcus y Sora",
+          "text": "¡Por el equipo, por la familia y por la libertad definitiva!",
+          "emotion": "JOY"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Poscréditos: Meses después, el hogar brilla con risas. Elena y el protagonista esperan con ilusión la llegada de su bebé.",
+          "emotion": "JOY"
+        }
+      ]
+    },
+    "ending_loop": {
+      "id": "ending_loop",
+      "title": "Final 4: El Bucle Infinito",
+      "background": "res://assets/images/backgrounds/bg_map_10.png",
+      "music": "res://assets/audio/music/horror_theme.wav",
+      "lines": [
+        {
+          "speaker": "Narrador",
+          "text": "El asedio ha fracasado. El equipo, Elena y Doña Carmen han caído ante el poder absoluto de Vane.",
+          "emotion": "HORROR"
+        },
+        {
+          "speaker": "Vane",
+          "text": "Pobres ingenuos... Todos creen que serán quienes rompan las cadenas.",
+          "emotion": "NEUTRAL"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Vane regresa a su trono frente a un inmenso mural con trofeos y emblemas de los equipos que ha derrotado.",
+          "emotion": "HORROR"
+        },
+        {
+          "speaker": "Vane",
+          "text": "Sonríe en la oscuridad al contemplar los recuerdos de sus víctimas... y reinicia el reloj.",
+          "emotion": "HORROR"
+        },
+        {
+          "speaker": "Narrador",
+          "text": "Poscréditos: En las fronteras del bosque, un nuevo protagonista y otro escuadrón caminan hacia el territorio de Vane. El ciclo comienza otra vez.",
+          "emotion": "NEUTRAL"
+        }
+      ]
+    }
+  }
+}

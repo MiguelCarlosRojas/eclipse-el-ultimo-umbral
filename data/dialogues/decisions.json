@@ -1,0 +1,40 @@
+{
+  "decisions": [
+    {
+      "id": "dec_hospital_ambush",
+      "context": "El Doctor Sin Rostro ha activado el gas neurotóxico en el ala infantil de San Vesper.",
+      "prompt": "¿A quién ordenas que cubra la retirada del equipo?",
+      "option_a": "Marcus usa su escudo blindado para proteger a Valeria (Ambos sobreviven)",
+      "option_b": "Avanzar sin cubrirse para conseguir los archivos antes (Marcus cae en el gas)",
+      "affected_target": "marcus",
+      "level_id": "map_4_lvl15"
+    },
+    {
+      "id": "dec_sanatorium_valve",
+      "context": "Una compuerta de presión está a punto de colapsar en el conducto subterráneo.",
+      "prompt": "¿Cómo decides sellar la válvula mecánica?",
+      "option_a": "Sora reprograma el circuito de seguridad a distancia (Éxito técnico)",
+      "option_b": "Forzar el mecanismo manualmente arriesgando a Dante (Dante perece bajo el derrumbe)",
+      "affected_target": "dante",
+      "level_id": "map_5_lvl12"
+    },
+    {
+      "id": "dec_mother_cell",
+      "context": "Has localizado la celda donde retienen a Doña Carmen, custodiada por centinelas de élite.",
+      "prompt": "¿Cuál es el plan de asalto?",
+      "option_a": "Asalto coordinado con todo el equipo cubriendo los flancos (Doña Carmen rescatada intacta)",
+      "option_b": "Infiltración solitaria a toda prisa (Doña Carmen muere en el fuego cruzado)",
+      "affected_target": "mother",
+      "level_id": "map_9_lvl18"
+    },
+    {
+      "id": "dec_partner_citadel",
+      "context": "Vane sostiene a Elena al borde del abismo del Bucle en la Ciudadela.",
+      "prompt": "¿Cómo respondes ante la provocación del antagonista?",
+      "option_a": "Confiar en el equipo y coordinar el rescate conjunto (Elena rescatada con vida)",
+      "option_b": "Ceder a la furia ciega y cargar de frente sin cobertura (Sacrificio fatal)",
+      "affected_target": "partner",
+      "level_id": "map_10_lvl19"
+    }
+  ]
+}

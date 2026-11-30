@@ -1,0 +1,78 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/maps/level_arena.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/game/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/game/hud/game_hud.tscn" id="3_hud"]
+[ext_resource type="Shader" path="res://assets/shaders/vignette_horror.gdshader" id="4_shader"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_atmo"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(960, 360, 1)
+direction = Vector3(-0.3, 1, 0)
+spread = 35.0
+initial_velocity_min = 16.0
+initial_velocity_max = 42.0
+gravity = Vector3(0, 8, 0)
+scale_min = 1.5
+scale_max = 3.5
+color = Color(0.85, 0.9, 1, 0.35)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_horror"]
+shader = ExtResource("4_shader")
+shader_parameter/vignette_intensity = 0.62
+shader_parameter/vignette_softness = 0.55
+shader_parameter/tint_color = Color(0.03, 0.02, 0.05, 1)
+shader_parameter/flicker_amount = 0.14
+
+[node name="LevelArena" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+z_index = -100
+scroll_scale = Vector2(0.28, 0.0)
+repeat_size = Vector2(1920, 0)
+repeat_times = 8
+
+[node name="BgTexture" type="TextureRect" parent="Parallax2D"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1920.0
+offset_bottom = 720.0
+expand_mode = 1
+stretch_mode = 6
+
+[node name="AtmosphereParticles" type="GPUParticles2D" parent="Parallax2D"]
+position = Vector2(960, 320)
+amount = 45
+process_material = SubResource("ParticleProcessMaterial_atmo")
+lifetime = 4.0
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.92, 0.94, 1, 1)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+
+[node name="PropsLayer" type="Node2D" parent="."]
+
+[node name="EntitiesLayer" type="Node2D" parent="."]
+
+[node name="ProjectilesLayer" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(128, 560)
+
+[node name="VignetteCanvas" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="VignetteRect" type="ColorRect" parent="VignetteCanvas"]
+visible = false
+material = SubResource("ShaderMaterial_horror")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="GameHUD" parent="." instance=ExtResource("3_hud")]

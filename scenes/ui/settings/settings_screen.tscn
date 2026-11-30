@@ -1,0 +1,272 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/settings_screen.gd" id="1_script"]
+
+[node name="SettingsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.048, 0.085, 1)
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="PanelContainer" parent="MainVBox"]
+layout_mode = 2
+
+[node name="HeaderHBox" type="HBoxContainer" parent="MainVBox/Header"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="MainVBox/Header/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+theme_override_font_sizes/font_size = 20
+text = "CONFIGURACIÓN DEL SISTEMA"
+
+[node name="BtnSave" type="Button" parent="MainVBox/Header/HeaderHBox"]
+custom_minimum_size = Vector2(180, 38)
+layout_mode = 2
+text = "APLICAR Y GUARDAR"
+
+[node name="BtnBack" type="Button" parent="MainVBox/Header/HeaderHBox"]
+custom_minimum_size = Vector2(150, 38)
+layout_mode = 2
+text = "VOLVER"
+
+[node name="Tabs" type="TabContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="General" type="ScrollContainer" parent="MainVBox/Tabs"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="MainVBox/Tabs/General"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="GeneralVBox" type="VBoxContainer" parent="MainVBox/Tabs/General/Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="GenGrid" type="GridContainer" parent="MainVBox/Tabs/General/Pad/GeneralVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 14
+columns = 2
+
+[node name="ResLabel" type="Label" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+layout_mode = 2
+text = "Resolución de Ventana:"
+
+[node name="OptResolution" type="OptionButton" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+custom_minimum_size = Vector2(220, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="UIScaleLabel" type="Label" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+layout_mode = 2
+text = "Escala de Interfaz (%):"
+
+[node name="SliderUIScale" type="HSlider" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+custom_minimum_size = Vector2(220, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 85.0
+max_value = 135.0
+step = 5.0
+value = 100.0
+
+[node name="LangLabel" type="Label" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+layout_mode = 2
+text = "Idioma del Juego:"
+
+[node name="OptLanguage" type="OptionButton" parent="MainVBox/Tabs/General/Pad/GeneralVBox/GenGrid"]
+custom_minimum_size = Vector2(220, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ChkFullscreen" type="CheckBox" parent="MainVBox/Tabs/General/Pad/GeneralVBox"]
+layout_mode = 2
+text = "Pantalla Completa (Fullscreen)"
+
+[node name="ChkVSync" type="CheckBox" parent="MainVBox/Tabs/General/Pad/GeneralVBox"]
+layout_mode = 2
+button_pressed = true
+text = "Sincronización Vertical (VSync)"
+
+[node name="BtnResetAll" type="Button" parent="MainVBox/Tabs/General/Pad/GeneralVBox"]
+custom_minimum_size = Vector2(260, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "RESTAURAR CONFIGURACIÓN DE FÁBRICA"
+
+[node name="Audio" type="ScrollContainer" parent="MainVBox/Tabs"]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="MainVBox/Tabs/Audio"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="AudioVBox" type="VBoxContainer" parent="MainVBox/Tabs/Audio/Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 18
+
+[node name="SlidersBox" type="VBoxContainer" parent="MainVBox/Tabs/Audio/Pad/AudioVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MuteRow" type="HBoxContainer" parent="MainVBox/Tabs/Audio/Pad/AudioVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ChkMute" type="CheckBox" parent="MainVBox/Tabs/Audio/Pad/AudioVBox/MuteRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Silencio global (Mute)"
+
+[node name="BtnTestSFX" type="Button" parent="MainVBox/Tabs/Audio/Pad/AudioVBox/MuteRow"]
+custom_minimum_size = Vector2(150, 38)
+layout_mode = 2
+text = "Probar SFX"
+
+[node name="BtnTestNotif" type="Button" parent="MainVBox/Tabs/Audio/Pad/AudioVBox/MuteRow"]
+custom_minimum_size = Vector2(180, 38)
+layout_mode = 2
+text = "Probar Notificación"
+
+[node name="Controles" type="MarginContainer" parent="MainVBox/Tabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 20
+
+[node name="ControlsVBox" type="VBoxContainer" parent="MainVBox/Tabs/Controles"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopControlsBar" type="HBoxContainer" parent="MainVBox/Tabs/Controles/ControlsVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Hint" type="Label" parent="MainVBox/Tabs/Controles/ControlsVBox/TopControlsBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Haz clic en una tecla para reasignarla. Detección automática de duplicados."
+
+[node name="BtnCancelRebind" type="Button" parent="MainVBox/Tabs/Controles/ControlsVBox/TopControlsBar"]
+visible = false
+layout_mode = 2
+text = "Cancelar"
+
+[node name="BtnResetControls" type="Button" parent="MainVBox/Tabs/Controles/ControlsVBox/TopControlsBar"]
+layout_mode = 2
+text = "Restaurar Controles Originales"
+
+[node name="StatusLabel" type="Label" parent="MainVBox/Tabs/Controles/ControlsVBox"]
+layout_mode = 2
+text = " "
+
+[node name="Scroll" type="ScrollContainer" parent="MainVBox/Tabs/Controles/ControlsVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActionsList" type="VBoxContainer" parent="MainVBox/Tabs/Controles/ControlsVBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Gráficos" type="ScrollContainer" parent="MainVBox/Tabs"]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="MainVBox/Tabs/Gráficos"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 24
+
+[node name="GraphicsVBox" type="VBoxContainer" parent="MainVBox/Tabs/Gráficos/Pad"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="Grid" type="GridContainer" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 14
+columns = 2
+
+[node name="QualityLabel" type="Label" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox/Grid"]
+layout_mode = 2
+text = "Calidad Gráfica:"
+
+[node name="OptQuality" type="OptionButton" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox/Grid"]
+custom_minimum_size = Vector2(220, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ChkParticles" type="CheckBox" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+text = "Activar Partículas Ambientales y de Combate"
+
+[node name="ChkShadows" type="CheckBox" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+text = "Activar Iluminación 2D y Sombras"
+
+[node name="ChkEffects" type="CheckBox" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+text = "Activar Efectos Visuales Avanzados y Auras"
+
+[node name="ChkCameraShake" type="CheckBox" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+text = "Activar Sacudida de Cámara al Recibir Impacto"
+
+[node name="ChkReduceMotion" type="CheckBox" parent="MainVBox/Tabs/Gráficos/Pad/GraphicsVBox"]
+layout_mode = 2
+text = "Reducir efectos visuales intensos y movimiento (Accesibilidad)"
+
+[node name="ConflictDialog" type="ConfirmationDialog" parent="."]
+title = "Conflicto de Teclas"
+initial_position = 2
+size = Vector2i(420, 150)
+ok_button_text = "Intercambiar"
+cancel_button_text = "Cancelar"

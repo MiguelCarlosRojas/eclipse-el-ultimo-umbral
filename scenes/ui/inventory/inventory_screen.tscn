@@ -1,0 +1,169 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/inventory_screen.gd" id="1_script"]
+
+[node name="InventoryScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.055, 0.09, 1)
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="PanelContainer" parent="MainVBox"]
+layout_mode = 2
+
+[node name="HeaderHBox" type="HBoxContainer" parent="MainVBox/Header"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="MainVBox/Header/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+theme_override_font_sizes/font_size = 20
+text = "INVENTARIO, ARMAS, VESTIMENTAS Y DOCUMENTOS"
+
+[node name="BtnBack" type="Button" parent="MainVBox/Header/HeaderHBox"]
+custom_minimum_size = Vector2(180, 38)
+layout_mode = 2
+text = "VOLVER AL MENÚ"
+
+[node name="BodyHBox" type="HBoxContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="EquipPanel" type="PanelContainer" parent="MainVBox/BodyHBox"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+
+[node name="EquipVBox" type="VBoxContainer" parent="MainVBox/BodyHBox/EquipPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="EquipTitle" type="Label" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.69, 0.16, 1)
+theme_override_font_sizes/font_size = 16
+text = "EQUIPAMIENTO ACTIVO"
+
+[node name="HeroPreview" type="TextureRect" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+custom_minimum_size = Vector2(140, 160)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WeaponLabel" type="Label" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+text = "Arma: -"
+
+[node name="ArmorLabel" type="Label" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+text = "Vestimenta: -"
+
+[node name="UnequipRow" type="HBoxContainer" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BtnUnequipWeapon" type="Button" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox/UnequipRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Quitar Arma"
+
+[node name="BtnUnequipArmor" type="Button" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox/UnequipRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Quitar Ropa"
+
+[node name="StatsLabel" type="Label" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.78, 0.98, 1)
+
+[node name="Sep" type="HSeparator" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+
+[node name="InspectLabel" type="Label" parent="MainVBox/BodyHBox/EquipPanel/EquipVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.75, 0.82, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "Selecciona «Inspeccionar» en cualquier objeto para ver sus atributos."
+autowrap_mode = 2
+
+[node name="Tabs" type="TabContainer" parent="MainVBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+current_tab = 0
+
+[node name="Armas" type="ScrollContainer" parent="MainVBox/BodyHBox/Tabs"]
+layout_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyHBox/Tabs/Armas"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Vestimentas" type="ScrollContainer" parent="MainVBox/BodyHBox/Tabs"]
+visible = false
+layout_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyHBox/Tabs/Vestimentas"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Consumibles" type="ScrollContainer" parent="MainVBox/BodyHBox/Tabs"]
+visible = false
+layout_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyHBox/Tabs/Consumibles"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Reliquias" type="ScrollContainer" parent="MainVBox/BodyHBox/Tabs"]
+visible = false
+layout_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyHBox/Tabs/Reliquias"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Documentos" type="ScrollContainer" parent="MainVBox/BodyHBox/Tabs"]
+visible = false
+layout_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyHBox/Tabs/Documentos"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2

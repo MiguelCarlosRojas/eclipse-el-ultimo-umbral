@@ -1,0 +1,73 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/endings_gallery.gd" id="1_script"]
+
+[node name="EndingsGallery" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.055, 0.09, 1)
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="PanelContainer" parent="MainVBox"]
+layout_mode = 2
+
+[node name="HeaderHBox" type="HBoxContainer" parent="MainVBox/Header"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="MainVBox/Header/HeaderHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.75, 0.45, 0.98, 1)
+theme_override_font_sizes/font_size = 20
+text = "GALERÍA DE FINALES NARRATIVOS (4 DESENLACES)"
+
+[node name="BtnEvaluate" type="Button" parent="MainVBox/Header/HeaderHBox"]
+custom_minimum_size = Vector2(240, 38)
+layout_mode = 2
+text = "EVALUAR MI DESTINO ACTUAL"
+
+[node name="BtnBack" type="Button" parent="MainVBox/Header/HeaderHBox"]
+custom_minimum_size = Vector2(160, 38)
+layout_mode = 2
+text = "VOLVER AL MENÚ"
+
+[node name="Scroll" type="ScrollContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Grid" type="GridContainer" parent="MainVBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="EvalDialog" type="AcceptDialog" parent="."]
+title = "Evaluación de Desenlace Narrativo"
+initial_position = 2
+size = Vector2i(540, 290)
+ok_button_text = "Entendido"
